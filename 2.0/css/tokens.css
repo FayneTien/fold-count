@@ -1,0 +1,106 @@
+/* Fold Count+ website: every color, type size and shadow is here.
+   The look is "window light", as in the App Store pictures: a pale wall, the light of a window
+   and the shadow of leaves across it, awards standing before it as folded paper.
+   Each tab is a wall and an hour of its own, from the blue of the morning to the violet of the evening. To recolor the page, change this file and nothing else. */
+:root, [data-wall=sky] {
+  color-scheme: light dark;
+  --wall: #D9EAF7;  --shade: #A3C6E2;  --light: #FFFEFA;  --glow: #E9F4FC;  --ink: #1E3550;  --cast: #2A527C;
+}
+[data-wall=blossom] { --wall: #FBDEDC;  --shade: #EDB4B2;  --light: #FFFDF9;  --glow: #FFF0EC;  --ink: #552A2E;  --cast: #8A3F42; }
+[data-wall=straw]   { --wall: #FBEBC4;  --shade: #EBCB85;  --light: #FFFEF7;  --glow: #FFF6DE;  --ink: #4A3A17;  --cast: #86601A; }
+[data-wall=mint]    { --wall: #D3F0E3;  --shade: #98D3BB;  --light: #FFFFFA;  --glow: #E6F9F0;  --ink: #17433A;  --cast: #1F6B55; }
+[data-wall=dusk]    { --wall: #D4CBF2;  --shade: #9F91DA;  --light: #FFEEDD;  --glow: #EDE2F7;  --ink: #2A2158;  --cast: #3F3390; }
+
+/* The hour: the window's light wanders over the wall and leans the other way towards evening */
+:root               { --sun: translateX(0); }
+[data-wall=blossom] { --sun: translateX(5%) skew(-5deg, -3deg); }
+[data-wall=straw]   { --sun: translateX(14%) skew(-11deg, -7deg); }
+[data-wall=mint]    { --sun: translateX(26%) skew(-17deg, -11deg); }
+[data-wall=dusk]    { --sun: translateX(10%) skew(-26deg, -17deg); }
+
+:root {
+  /* What the colors are used for; all follow the wall */
+  --light-strength: .92;
+  --leaf-strength: .55;
+  --bead: #F08A24;                 /* the joint of the hinge, as in the app's icon */
+}
+:root, [data-wall] {
+  --sheet: #FFFEFC;
+  --sheet-shade: color-mix(in srgb, var(--wall) 45%, #FFFEFC);
+  --line: color-mix(in srgb, var(--ink) 16%, transparent);
+  --edge: color-mix(in srgb, var(--ink) 55%, transparent);
+  --text: var(--ink);
+  --text-soft: color-mix(in srgb, var(--ink) 90%, var(--wall));
+  --link: var(--ink);
+  --focus: var(--cast);
+  --button: var(--ink);
+  --button-text: #FFFEFC;
+  --error: #A3201F;
+  --wish: #962220;
+  --mark: #FFE08A;
+  /* Paper before a wall: the light comes from the upper left. Never on the pictures of iPhone Duo. */
+  --shadow-low: 0 1px 1px color-mix(in srgb, var(--cast) 8%, transparent), 2px 5px 14px color-mix(in srgb, var(--cast) 10%, transparent);
+  --turned: color-mix(in srgb, var(--shade) 42%, var(--sheet));      /* the back of a turned corner */
+  --shadow: 0 1px 2px color-mix(in srgb, var(--cast) 12%, transparent), 6px 16px 40px color-mix(in srgb, var(--cast) 18%, transparent);
+  --stand: drop-shadow(1px 2px 2px color-mix(in srgb, var(--cast) 30%, transparent)) drop-shadow(10px 22px 22px color-mix(in srgb, var(--cast) 30%, transparent));
+  --stand-low: drop-shadow(1px 1px 1px color-mix(in srgb, var(--cast) 22%, transparent)) drop-shadow(4px 9px 9px color-mix(in srgb, var(--cast) 22%, transparent));
+}
+:root {
+  /* Type: titles as in a book, words as in the app. The letters are below. */
+  --size-small: .8125rem;
+  --size-note: .9375rem;
+  --size-body: 1.0625rem;
+  --size-lead: clamp(1.125rem, .97rem + .55vw, 1.375rem);
+  --size-h3: clamp(1.3125rem, 1.15rem + .55vw, 1.625rem);
+  --size-h2: clamp(2rem, 1.35rem + 2.4vw, 3.5rem);
+  --size-title: clamp(2.75rem, 1.4rem + 4.6vw, 5.4rem);
+  --size-count: clamp(4.25rem, min(1.6rem + 10.5vw, 12svh), 10rem);
+
+  --way: 1;                        /* -1 where the page is read from right to left */
+
+  /* Movement */
+  --calm: cubic-bezier(.3, .05, .15, 1);
+  --quick: .22s;
+  --slow: .7s;
+}
+
+[dir=rtl] { --way: -1; }
+
+/* The letters: the system's own, for every script. Nothing is loaded. */
+:root, [lang] {
+  --serif: ui-serif, "New York", "Iowan Old Style", "Palatino Linotype", Georgia, var(--serif-own), serif;
+  --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", var(--sans-own), sans-serif;
+  --serif-own: "Times New Roman";  --sans-own: "Segoe UI", Roboto, "Noto Sans";
+}
+:lang(zh)      { --serif-own: "Songti SC", "STSong", "Source Han Serif SC", "Noto Serif CJK SC", "SimSun";  --sans-own: "PingFang SC", "Hiragino Sans GB", "Segoe UI", "Microsoft YaHei", "Noto Sans CJK SC"; }
+:lang(zh-Hant) { --serif-own: "Songti TC", "Source Han Serif TC", "Noto Serif CJK TC", "PMingLiU";  --sans-own: "PingFang TC", "Segoe UI", "Microsoft JhengHei", "Noto Sans CJK TC"; }
+:lang(ja)      { --serif-own: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Source Han Serif", "Noto Serif CJK JP";  --sans-own: "Hiragino Sans", "Segoe UI", "Yu Gothic UI", "Meiryo", "Noto Sans CJK JP"; }
+:lang(ko)      { --serif-own: "AppleMyungjo", "Nanum Myeongjo", "Noto Serif CJK KR", "Batang";  --sans-own: "Apple SD Gothic Neo", "Segoe UI", "Malgun Gothic", "Noto Sans CJK KR"; }
+:lang(ar)      { --serif-own: "Noto Naskh Arabic", "Geeza Pro", "Traditional Arabic", "Times New Roman";  --sans-own: "SF Arabic", "Geeza Pro", "Segoe UI", "Noto Sans Arabic"; }
+:lang(he)      { --serif-own: "New Peninim MT", "Noto Serif Hebrew", "David", "Times New Roman";  --sans-own: "SF Hebrew", "Arial Hebrew", "Segoe UI", "Noto Sans Hebrew"; }
+:lang(hi)      { --serif-own: "Devanagari MT", "Noto Serif Devanagari", "Nirmala UI";  --sans-own: "Kohinoor Devanagari", "Nirmala UI", "Noto Sans Devanagari"; }
+:lang(vi)      { --serif: ui-serif, "New York", "Palatino", "Palatino Linotype", Georgia, var(--serif-own), serif; }                 /* Iowan Old Style sets the horn of ư and ơ above the letter */
+:lang(th)      { --serif-own: "Noto Serif Thai", "Thonburi", "Leelawadee UI";  --sans-own: "Thonburi", "Leelawadee UI", "Noto Sans Thai"; }
+
+@media (prefers-color-scheme: dark) {
+  /* The same room at night: moonlight on the blue, green and violet walls, a lamp on the warm ones */
+  :root, [data-wall=sky] { --wall: #16243A;  --shade: #0A1424;  --light: #9CC6F5;  --glow: #213754;  --ink: #E9F1FA;  --cast: #02060E; }
+  [data-wall=blossom] { --wall: #33202B;  --shade: #1D1019;  --light: #FFB08C;  --glow: #4B303C;  --ink: #FBEBEA;  --cast: #0B0408; }
+  [data-wall=straw]   { --wall: #382819;  --shade: #20150B;  --light: #FFBE78;  --glow: #533B23;  --ink: #FBEFDC;  --cast: #0A0602; }
+  [data-wall=mint]    { --wall: #1C2E2B;  --shade: #0F1B19;  --light: #B9E0D2;  --glow: #2B433E;  --ink: #E4F7F0;  --cast: #020A08; }
+  [data-wall=dusk]    { --wall: #231D42;  --shade: #131028;  --light: #B9A9FA;  --glow: #372F60;  --ink: #EFEBFB;  --cast: #05030F; }
+  :root { --light-strength: .2; --leaf-strength: .8; }
+  :root, [data-wall] {
+    --sheet: color-mix(in srgb, var(--glow) 72%, var(--wall));
+    --sheet-shade: color-mix(in srgb, var(--wall) 65%, var(--glow));
+    --focus: #FFC07A;
+    --button-text: var(--wall);
+    --error: #FFB0A3;
+    --wish: #FFC9B6;
+    --mark: #7A5A12;
+    --stand: drop-shadow(1px 2px 2px rgb(0 0 0 / .35)) drop-shadow(10px 22px 24px rgb(0 0 0 / .5));
+    --stand-low: drop-shadow(1px 1px 1px rgb(0 0 0 / .3)) drop-shadow(4px 9px 10px rgb(0 0 0 / .4));
+    --shadow-low: 2px 5px 14px rgb(0 0 0 / .22);
+    --shadow: 6px 16px 40px rgb(0 0 0 / .35);
+  }
+}

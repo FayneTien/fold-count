@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="ja" data-wall="sky">
+<head>
+  <!-- Written by site-source/make.py from index.html and text/ja.json: change those, not this page. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fold Count+：開くたびに、カウント</title>
+  <meta name="description" content="Fold Count+は、iPhone Duoを開いた回数と閉じた回数をすべて数え、紙のアワードを折り上げます。">
+  <meta property="og:title" content="Fold Count+">
+  <meta property="og:description" content="Fold Count+は、iPhone Duoを開いた回数と閉じた回数をすべて数え、紙のアワードを折り上げます。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://faynetien.github.io/fold-count/2.0/art/share-en.jpg">
+  <meta name="theme-color" content="#D9EAF7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16243A" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://faynetien.github.io/fold-count/2.0/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://faynetien.github.io/fold-count/2.0/">
+  <link rel="alternate" hreflang="en" href="https://faynetien.github.io/fold-count/2.0/">
+  <link rel="alternate" hreflang="ar" href="https://faynetien.github.io/fold-count/2.0/ar/">
+  <link rel="alternate" hreflang="bg" href="https://faynetien.github.io/fold-count/2.0/bg/">
+  <link rel="alternate" hreflang="ca" href="https://faynetien.github.io/fold-count/2.0/ca/">
+  <link rel="alternate" hreflang="cs" href="https://faynetien.github.io/fold-count/2.0/cs/">
+  <link rel="alternate" hreflang="da" href="https://faynetien.github.io/fold-count/2.0/da/">
+  <link rel="alternate" hreflang="de" href="https://faynetien.github.io/fold-count/2.0/de/">
+  <link rel="alternate" hreflang="el" href="https://faynetien.github.io/fold-count/2.0/el/">
+  <link rel="alternate" hreflang="es" href="https://faynetien.github.io/fold-count/2.0/es/">
+  <link rel="alternate" hreflang="et" href="https://faynetien.github.io/fold-count/2.0/et/">
+  <link rel="alternate" hreflang="fi" href="https://faynetien.github.io/fold-count/2.0/fi/">
+  <link rel="alternate" hreflang="fil" href="https://faynetien.github.io/fold-count/2.0/fil/">
+  <link rel="alternate" hreflang="fr" href="https://faynetien.github.io/fold-count/2.0/fr/">
+  <link rel="alternate" hreflang="he" href="https://faynetien.github.io/fold-count/2.0/he/">
+  <link rel="alternate" hreflang="hi" href="https://faynetien.github.io/fold-count/2.0/hi/">
+  <link rel="alternate" hreflang="hr" href="https://faynetien.github.io/fold-count/2.0/hr/">
+  <link rel="alternate" hreflang="hu" href="https://faynetien.github.io/fold-count/2.0/hu/">
+  <link rel="alternate" hreflang="id" href="https://faynetien.github.io/fold-count/2.0/id/">
+  <link rel="alternate" hreflang="is" href="https://faynetien.github.io/fold-count/2.0/is/">
+  <link rel="alternate" hreflang="it" href="https://faynetien.github.io/fold-count/2.0/it/">
+  <link rel="alternate" hreflang="ja" href="https://faynetien.github.io/fold-count/2.0/ja/">
+  <link rel="alternate" hreflang="ko" href="https://faynetien.github.io/fold-count/2.0/ko/">
+  <link rel="alternate" hreflang="lt" href="https://faynetien.github.io/fold-count/2.0/lt/">
+  <link rel="alternate" hreflang="lv" href="https://faynetien.github.io/fold-count/2.0/lv/">
+  <link rel="alternate" hreflang="ms" href="https://faynetien.github.io/fold-count/2.0/ms/">
+  <link rel="alternate" hreflang="nb" href="https://faynetien.github.io/fold-count/2.0/nb/">
+  <link rel="alternate" hreflang="nl" href="https://faynetien.github.io/fold-count/2.0/nl/">
+  <link rel="alternate" hreflang="pl" href="https://faynetien.github.io/fold-count/2.0/pl/">
+  <link rel="alternate" hreflang="pt-BR" href="https://faynetien.github.io/fold-count/2.0/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://faynetien.github.io/fold-count/2.0/pt-PT/">
+  <link rel="alternate" hreflang="ro" href="https://faynetien.github.io/fold-count/2.0/ro/">
+  <link rel="alternate" hreflang="ru" href="https://faynetien.github.io/fold-count/2.0/ru/">
+  <link rel="alternate" hreflang="sk" href="https://faynetien.github.io/fold-count/2.0/sk/">
+  <link rel="alternate" hreflang="sl" href="https://faynetien.github.io/fold-count/2.0/sl/">
+  <link rel="alternate" hreflang="sv" href="https://faynetien.github.io/fold-count/2.0/sv/">
+  <link rel="alternate" hreflang="th" href="https://faynetien.github.io/fold-count/2.0/th/">
+  <link rel="alternate" hreflang="tr" href="https://faynetien.github.io/fold-count/2.0/tr/">
+  <link rel="alternate" hreflang="uk" href="https://faynetien.github.io/fold-count/2.0/uk/">
+  <link rel="alternate" hreflang="vi" href="https://faynetien.github.io/fold-count/2.0/vi/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://faynetien.github.io/fold-count/2.0/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://faynetien.github.io/fold-count/2.0/zh-Hant/">
+  <script>/* before anything is fetched: which colors the awards wear here, Kasumi (art/) or Washi (art/washi/), as chosen earlier; and the first film */
+    (d => { let own = 'art/'; try { if (localStorage.awardPaper === 'original') { d.dataset.paper = 'original'; own = 'art/washi/'; } } catch { /* Kasumi */ }
+      document.head.append(Object.assign(document.createElement('link'), { rel: 'preload', as: 'fetch', crossOrigin: '', fetchPriority: 'high', href: '../' + own + 'rise/1-' + (matchMedia('(max-width: 699px)').matches ? 'small' : 'large') + '.mp4' }));
+      if (own === 'art/') return;
+      const turn = new MutationObserver(all => { for (const { addedNodes } of all) for (const e of addedNodes) if (e.matches?.('img, source') && !('own' in e.dataset)) for (const a of ['src', 'srcset']) if (e.hasAttribute(a)) { const was = e.getAttribute(a), is = was.replace(/art\/(?=(grid|rise)\/)/, own); if (is !== was) e.setAttribute(a, is); } });
+      turn.observe(d, { childList: true, subtree: true }); addEventListener('DOMContentLoaded', () => turn.disconnect()); })(document.documentElement)</script>
+  <link rel="stylesheet" href="../css/tokens.css?v=6c16">
+  <link rel="stylesheet" href="../css/site.css?v=6c16">
+  <script>/* before the first paint: may things move, and the hour of the day for the light. Should the scripts not come, everything is shown, one below the other */
+    (d => { d.classList.add('js'); d.late = setTimeout(d.plain = () => d.classList.remove('js', 'moves'), 9000); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('moves'); d.style.setProperty('--hour', Math.max(-1, Math.min(1, (new Date().getHours() - 12) / 6))); })(document.documentElement)</script>
+</head>
+<body class="home">
+<a class="skip" href="#main">本文へ移動</a>
+<div class="room" aria-hidden="true"><div class="panes"><i></i></div><div class="twig far"><i></i></div><div class="twig near"><i></i></div></div>
+<header class="band">
+  <div class="band-in wrap">
+    <a class="brand" href="#overview"><img src="../art/icon.webp" width="512" height="512" alt=""><span>Fold Count+</span></a>
+    <nav class="tabs" aria-label="メイン">
+      <a href="#overview" data-name="概要"><span>概要</span></a>
+      <a href="#awards" data-name="アワード"><span>アワード</span></a>
+      <a href="#features" data-name="機能"><span>機能</span></a>
+      <a href="#support" data-name="サポート"><span>サポート</span></a>
+      <a href="#feedback" data-name="ご意見"><span>ご意見</span></a>
+      <span class="hinge" aria-hidden="true"><i></i><i></i><b></b></span>
+    </nav>
+    <a class="tongue" data-languages href="#languages" aria-label="言語: 日本語"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c4.6 4.6 4.6 12.4 0 17M12 3.5c-4.6 4.6-4.6 12.4 0 17"/></svg><span>日本語</span></a>
+  </div>
+</header>
+<main id="main">
+
+  <section class="panel" id="overview" data-is="sky" data-title="Fold Count+：開くたびに、カウント">
+    <div class="rise" id="rise">
+      <div class="rise-in">
+        <div class="rise-grid wrap">
+          <div class="say"><h1 class="title">ひと開きも<br>逃さない</h1>
+            <div class="words"><p class="lead">Fold Count+は、iPhone Duoを開いた回数と閉じた回数を数えます。<span class="also">とっておきたい数になると、一枚の紙がひとりでに折り上がり、アワードになります。</span></p>
+              <p class="links"><a class="button" href="https://apps.apple.com/app/id6838592084">App Storeで見る</a></p></div>
+          </div>
+          <div class="spot"><div class="paper"><canvas class="reel" width="1360" height="1360" aria-hidden="true"></canvas><div class="now"><picture><source media="(max-width: 699px)" srcset="../art/rise/1000-small.webp"><img src="../art/rise/1000-large.webp" width="893" height="893" draggable="false" alt="千羽目の鶴、開閉1,000回で贈られる紙のアワード" class="on"></picture></div></div></div>
+          <div class="tally"><output aria-live="off">1,000</output><p class="unit"><span>回の開閉</span><span class="names"><span>最初の一葉</span><span>小さな舟</span><span>風車</span><span>菖蒲の花</span><span class="on">千羽目の鶴<small>千回目の折り目。願いごとをする時です。</small></span></span></p></div>
+          <div class="track">
+            <button class="again" type="button" data-does="pause" aria-label="一時停止"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p-pause" d="M9 6v12M15 6v12"/><path class="p-play" d="m9 6 9 6-9 6z"/><path class="p-again" d="M5 12a7 7 0 1 0 2.2-5.1M7 3v4h4"/></svg><span>一時停止</span></button>
+            <button class="mark got" type="button" disabled aria-label="最初の一葉" style="--at:.25"><span class="pic"><picture><source media="(max-width: 699px)" srcset="../art/rise/1-small.webp"><img src="../art/rise/1-large.webp" width="893" height="893" draggable="false" alt=""></picture></span></button>
+            <button class="mark got" type="button" disabled aria-label="小さな舟" style="--at:.4375"><span class="pic"><picture><source media="(max-width: 699px)" srcset="../art/rise/10-small.webp"><img src="../art/rise/10-large.webp" fetchpriority="low" width="893" height="893" draggable="false" alt=""></picture></span></button>
+            <button class="mark got" type="button" disabled aria-label="風車" style="--at:.625"><span class="pic"><picture><source media="(max-width: 699px)" srcset="../art/rise/50-small.webp"><img src="../art/rise/50-large.webp" fetchpriority="low" width="893" height="893" draggable="false" alt=""></picture></span></button>
+            <button class="mark got" type="button" disabled aria-label="菖蒲の花" style="--at:.8125"><span class="pic"><picture><source media="(max-width: 699px)" srcset="../art/rise/100-small.webp"><img src="../art/rise/100-large.webp" fetchpriority="low" width="893" height="893" draggable="false" alt=""></picture></span></button>
+            <button class="mark got" type="button" disabled aria-label="千羽目の鶴" style="--at:1"><span class="pic"><picture><source media="(max-width: 699px)" srcset="../art/rise/1000-small.webp"><img src="../art/rise/1000-large.webp" fetchpriority="low" width="893" height="893" draggable="false" alt=""></picture></span></button>
+            <input type="range" min="0" max="1000" value="1000" aria-label="開閉の回数：ドラッグして紙を折る"></div>
+        </div>
+      </div>
+      <script>/* before the first paint: nothing is folded yet. Not with Save-Data, nor a second time in a visit; should the script not come, the crane is simply there */
+        (r => { if (!document.documentElement.classList.contains('moves') || navigator.connection?.saveData) return;
+          try { if (sessionStorage.risen && performance.getEntriesByType('navigation')[0]?.type !== 'reload') return; } catch { /* it plays */ }
+          const n = r.querySelector('output'), line = r.querySelector('input'), on = r.querySelectorAll('.on'), got = r.querySelectorAll('.got'); r.classList.add('live'); r.style.setProperty('--p', 0); n.textContent = '0'; line.value = 0; on.forEach(e => e.classList.remove('on')); got.forEach(e => e.classList.remove('got'));
+          window.riseWait = setTimeout(() => { r.classList.remove('live'); r.style.removeProperty('--p'); n.textContent = '1,000'; line.value = 1000; on.forEach(e => e.classList.add('on')); got.forEach(e => e.classList.add('got')); }, 6000); })(document.getElementById('rise'))</script>
+    </div>
+    <figure class="device"><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/dashboard-inner-ja-night.webp"><img src="../art/screens/dashboard-inner-ja-day.webp" width="1600" height="1162" loading="lazy" fetchpriority="low" alt="iPhone Duoの内側の画面のFold Count+。左に今日の回数と履歴、右にアワードと角度"></picture>
+      <figcaption><h2>iPhone Duoのために</h2></figcaption></figure>
+    <div class="new">
+      <div class="wrap"><h2>2.0の新しいページ</h2></div>
+      <ul class="leaflet" tabindex="0" aria-label="2.0の新機能">
+        <li style="--n:0"><img loading="lazy" src="../art/grid/unfolds.1000.webp" width="330" height="330" alt=""><h3>アワード</h3><p>獲得すると、一枚の平らな紙からひとりでに折り上がります。誰でも無料です。</p></li>
+        <li style="--n:1"><img loading="lazy" src="../art/grid/ltd.2027.midautumn.webp" width="330" height="330" alt=""><h3>期間限定<wbr>アワード</h3><p>旧正月からハロウィーンまで、世界の記念日。</p></li>
+        <li style="--n:2"><img loading="lazy" src="../art/grid/month.webp" width="330" height="330" alt=""><h3>月間<wbr>チャレンジ</h3><p>最近の使い方に合わせて、毎月新しく。</p></li>
+        <li style="--n:3"><img loading="lazy" src="../art/grid/goal.500.webp" width="330" height="330" alt=""><h3>1日の目標</h3><p>お好みで。100%から500%まで、各レベルにアワードがあります。</p></li>
+        <li style="--n:4"><img loading="lazy" src="../art/grid/early.10.webp" width="330" height="330" alt=""><h3>習慣</h3><p>1週間のうちよく開く時間帯と、1回に使う長さ。</p></li>
+        <li style="--n:5"><img loading="lazy" src="../art/grid/ltd.2027.friendship.webp" width="330" height="330" alt=""><h3>ふりかえり<wbr>カード</h3><p>1週間や1か月を1枚の画像に。残しても、共有しても。</p></li>
+      </ul>
+    </div>
+    <div class="two wrap">
+      <div><h3>ひとりでにカウント</h3><p>ショートカットのオートメーションを2つ、一度設定するだけ。あとはAppを開いていなくても、再起動後も、開くたびに数えます。設定方法はFold Count+が順を追って案内します。</p><p class="links"><a href="#support">設定方法</a></p></div>
+      <div><h3>見られるのはあなただけ</h3><p>アカウントも広告もなく、データは収集しません。カウントとアワードは、お使いのデバイスとあなた自身のiCloudにだけ保存されます。</p><p class="links"><a href="privacy.html">プライバシーポリシー</a></p></div>
+      <div><h3>無料で、Proもあります</h3><p>無料版はAppの起動中にカウントし、アワードはすべて使えます。Fold Count+ Proは、すべてのカウントを保存し、iCloudで同期し、すべてのウィジェットを解放します。月額プランのサブスクリプションか、1回限りの購入の買い切りプランを選べます。</p></div>
+      <div><h3>iPhone Duoが必要です</h3><p>カウントにはiOS 27.1以降を搭載したiPhone Duoが必要です。自動カウントにはiOS 27.2以降が必要です。</p><p class="links"><a href="https://apps.apple.com/app/id6838592084">App Storeで見る</a></p></div>
+    </div>
+  </section>
+
+  <section class="panel" id="awards" data-is="blossom" data-title="アワード · Fold Count+">
+    <div class="panel-in wrap">
+      <div class="head"><h2>ひとりでに折り上がるアワード</h2>
+        <p class="lead"><span data-awards="全部で#種類。">全部で105種類。</span>タップすると、一枚の平らな紙から折り上がる様子が見られます。指で回せば裏側も。誰でも無料です。</p>
+        <div class="papers"><div class="paper-choice paper-switch" role="radiogroup" aria-label="アワードのテーマ"><label><input type="radio" name="paper-tab" value="bokashi" checked><img data-own loading="lazy" src="../art/grid/unfolds.1000.webp" width="330" height="330" alt=""><span>かすみ</span></label><label><input type="radio" name="paper-tab" value="original"><img data-own loading="lazy" src="../art/washi/grid/unfolds.1000.webp" width="330" height="330" alt=""><span>和紙</span></label></div><p class="soft">ここでは2つの色合いをご覧いただけます。Appでは「和紙」はProに含まれます。</p></div></div>
+      <div class="chips" role="group" aria-label="種類で絞り込む"><button type="button" value="" aria-pressed="true">すべて</button><button type="button" value="special" aria-pressed="false">スペシャル</button><button type="button" value="unfolds" aria-pressed="false">開閉の回数</button><button type="button" value="hours" aria-pressed="false">内側画面の時間</button><button type="button" value="streak" aria-pressed="false">連続日数</button><button type="button" value="day" aria-pressed="false">1日の開閉</button><button type="button" value="session" aria-pressed="false">ひと続き</button><button type="button" value="semifold" aria-pressed="false">半開き</button><button type="button" value="angles" aria-pressed="false">角度</button><button type="button" value="habits" aria-pressed="false">習慣</button><button type="button" value="goal" aria-pressed="false">1日の目標</button><button type="button" value="limited" aria-pressed="false">期間限定アワード</button></div>
+      <section class="family" data-family="special" aria-labelledby="family-special">
+        <div class="family-head"><h3 id="family-special">スペシャル</h3><p>最初のひとつはAppに最初から付いています。そこにいる小さな子は、続く一年であなたと一緒に育ちます。</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/welcome.first" data-name="今日から" data-line="今日からは、Duoと過ごす毎日のどんな瞬間も、この子が一緒です。" data-more="Fold Count+を開きます。" data-kind="スペシャル"><img loading="lazy" src="../art/grid/welcome.first.webp" width="330" height="330" alt=""><b>今日から</b></a></li>
+          <li><a href="#awards/welcome.half" data-name="大きくなったね" data-line="一緒に半年。ちいさな子は、あっという間に大きくなりました。" data-more="Fold Count+を初めて入手してから6か月たちます。" data-kind="スペシャル"><img loading="lazy" src="../art/grid/welcome.half.webp" width="330" height="330" alt=""><b>大きくなったね</b></a></li>
+          <li><a href="#awards/welcome.1y" data-name="すっかり大人" data-line="まる一年となりで過ごして、すっかり大人になりました。" data-more="Fold Count+を初めて入手してから1年たちます。" data-kind="スペシャル"><img loading="lazy" src="../art/grid/welcome.1y.webp" width="330" height="330" alt=""><b>すっかり大人</b></a></li>
+          <li><a href="#awards/welcome.2y" data-name="まだここに" data-line="二年たった今も、同じ小さな丘の上にいます。" data-more="Fold Count+を初めて入手してから2年たちます。" data-kind="スペシャル"><img loading="lazy" src="../art/grid/welcome.2y.webp" width="330" height="330" alt=""><b>まだここに</b></a></li>
+          <li><a href="#awards/welcome.3y" data-name="いつもの場所" data-line="三年たっても、いつもの場所から見上げています。" data-more="Fold Count+を初めて入手してから3年たちます。" data-kind="スペシャル"><img loading="lazy" src="../art/grid/welcome.3y.webp" width="330" height="330" alt=""><b>いつもの場所</b></a></li>
+        </ul>
+      </section>
+      <section class="family" data-family="unfolds" aria-labelledby="family-unfolds">
+        <div class="family-head"><h3 id="family-unfolds">開閉の回数</h3><p>開くたび、閉じるたびに、折り目がひとつ増えます。</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/unfolds.1" data-name="最初の一葉" data-line="最初の折り目。すべてはここから。" data-more="" data-kind="開閉の回数"><img loading="lazy" src="../art/grid/unfolds.1.webp" width="330" height="330" alt=""><b>最初の一葉</b></a></li>
+          <li><a href="#awards/unfolds.10" data-name="小さな舟" data-line="開閉10回で、舟は岸を離れました。" data-more="" data-kind="開閉の回数"><img loading="lazy" src="../art/grid/unfolds.10.webp" width="330" height="330" alt=""><b>小さな舟</b></a></li>
+          <li><a href="#awards/unfolds.50" data-name="風車" data-line="50回、風車が回りはじめました。" data-more="" data-kind="開閉の回数"><img loading="lazy" src="../art/grid/unfolds.50.webp" width="330" height="330" alt=""><b>風車</b></a></li>
+          <li><a href="#awards/unfolds.100" data-name="菖蒲の花" data-line="100回、最初の花が開きました。" data-more="" data-kind="開閉の回数"><img loading="lazy" src="../art/grid/unfolds.100.webp" width="330" height="330" alt=""><b>菖蒲の花</b></a></li>
+          <li><a href="#awards/unfolds.250" data-name="紙の蝶" data-line="開いて閉じて、それが飛ぶということ。" data-more="" data-kind="開閉の回数"><img loading="lazy" src="../art/grid/unfolds.250.webp" width="330" height="330" alt=""><b>紙の蝶</b></a></li>
+          <li><a href="#awards/unfolds.500" data-name="滝のぼりの鯉" data-line="500回、どれも流れに逆らって。" data-more="" data-kind="開閉の回数"><img loading="lazy" src="../art/grid/unfolds.500.webp" width="330" height="330" alt=""><b>滝のぼりの鯉</b></a></li>
+          <li><a href="#awards/unfolds.1000" data-name="千羽目の鶴" data-line="千回目の折り目。願いごとをする時です。" data-more="" data-kind="開閉の回数"><img loading="lazy" src="../art/grid/unfolds.1000.webp" width="330" height="330" alt=""><b>千羽目の鶴</b></a></li>
+          <li><a href="#awards/unfolds.2500" data-name="トンボ" data-line="トンボは前にしか飛ばないと言います。" data-more="" data-kind="開閉の回数"><img loading="lazy" src="../art/grid/unfolds.2500.webp" width="330" height="330" alt=""><b>トンボ</b></a></li>
+          <li><a href="#awards/unfolds.5000" data-name="振り向くキツネ" data-line="5000回。振り向いて、あなたを見ました。" data-more="" data-kind="開閉の回数"><img loading="lazy" src="../art/grid/unfolds.5000.webp" width="330" height="330" alt=""><b>振り向くキツネ</b></a></li>
+          <li><a href="#awards/unfolds.10000" data-name="万年の亀" data-line="1万回、一歩ずつ。" data-more="" data-kind="開閉の回数"><img loading="lazy" src="../art/grid/unfolds.10000.webp" width="330" height="330" alt=""><b>万年の亀</b></a></li>
+          <li><a href="#awards/unfolds.25000" data-name="重なる蓮" data-line="2万5000回、一枚ずつ開いて。" data-more="" data-kind="開閉の回数"><img loading="lazy" src="../art/grid/unfolds.25000.webp" width="330" height="330" alt=""><b>重なる蓮</b></a></li>
+          <li><a href="#awards/unfolds.50000" data-name="帰りつばめ" data-line="5万回、出かけては帰ってきて。" data-more="" data-kind="開閉の回数"><img loading="lazy" src="../art/grid/unfolds.50000.webp" width="330" height="330" alt=""><b>帰りつばめ</b></a></li>
+          <li><a href="#awards/unfolds.100000" data-name="紙の鳳凰" data-line="10万回の開閉が、この二枚の翼に。" data-more="" data-kind="開閉の回数"><img loading="lazy" src="../art/grid/unfolds.100000.webp" width="330" height="330" alt=""><b>紙の鳳凰</b></a></li>
+        </ul>
+      </section>
+      <section class="family" data-family="hours" aria-labelledby="family-hours">
+        <div class="family-head"><h3 id="family-hours">内側画面の時間</h3><p>内側の画面で過ごした時間の合計。</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/hours.1" data-name="一本のろうそく" data-line="最初の1時間は、ろうそくの灯りで。" data-more="" data-kind="内側画面の時間"><img loading="lazy" src="../art/grid/hours.1.webp" width="330" height="330" alt=""><b>一本のろうそく</b></a></li>
+          <li><a href="#awards/hours.5" data-name="腰を落ち着けて" data-line="5時間。居場所が見つかりました。" data-more="" data-kind="内側画面の時間"><img loading="lazy" src="../art/grid/hours.5.webp" width="330" height="330" alt=""><b>腰を落ち着けて</b></a></li>
+          <li><a href="#awards/hours.10" data-name="なじみの灯り" data-line="10時間。内側の画面がわが家のようになりました。" data-more="" data-kind="内側画面の時間"><img loading="lazy" src="../art/grid/hours.10.webp" width="330" height="330" alt=""><b>なじみの灯り</b></a></li>
+          <li><a href="#awards/hours.24" data-name="まるまる一日" data-line="合わせて、昼と夜がひとめぐり。" data-more="" data-kind="内側画面の時間"><img loading="lazy" src="../art/grid/hours.24.webp" width="330" height="330" alt=""><b>まるまる一日</b></a></li>
+          <li><a href="#awards/hours.50" data-name="二日と少し" data-line="二日二晩と、あと2時間。" data-more="" data-kind="内側画面の時間"><img loading="lazy" src="../art/grid/hours.50.webp" width="330" height="330" alt=""><b>二日と少し</b></a></li>
+          <li><a href="#awards/hours.100" data-name="紙の提灯" data-line="100時間を祝って、提灯に灯りがともりました。" data-more="" data-kind="内側画面の時間"><img loading="lazy" src="../art/grid/hours.100.webp" width="330" height="330" alt=""><b>紙の提灯</b></a></li>
+          <li><a href="#awards/hours.250" data-name="傘の下で" data-line="250時間。何度もの雨をやり過ごせるほどです。" data-more="" data-kind="内側画面の時間"><img loading="lazy" src="../art/grid/hours.250.webp" width="330" height="330" alt=""><b>傘の下で</b></a></li>
+          <li><a href="#awards/hours.500" data-name="二十の昼と夜" data-line="つなげると、20日と20夜を少し超えます。" data-more="" data-kind="内側画面の時間"><img loading="lazy" src="../art/grid/hours.500.webp" width="330" height="330" alt=""><b>二十の昼と夜</b></a></li>
+          <li><a href="#awards/hours.1000" data-name="満月" data-line="1000時間。月が満ちました。" data-more="" data-kind="内側画面の時間"><img loading="lazy" src="../art/grid/hours.1000.webp" width="330" height="330" alt=""><b>満月</b></a></li>
+          <li><a href="#awards/hours.2500" data-name="季節を越えて" data-line="104の昼と夜、ひとつの季節より長く。" data-more="" data-kind="内側画面の時間"><img loading="lazy" src="../art/grid/hours.2500.webp" width="330" height="330" alt=""><b>季節を越えて</b></a></li>
+          <li><a href="#awards/hours.5000" data-name="半年を越えて" data-line="208の昼と夜、ひと筋の折り目の両側で。" data-more="" data-kind="内側画面の時間"><img loading="lazy" src="../art/grid/hours.5000.webp" width="330" height="330" alt=""><b>半年を越えて</b></a></li>
+          <li><a href="#awards/hours.10000" data-name="金の扇" data-line="1万時間、いっぱいに開いて。" data-more="" data-kind="内側画面の時間"><img loading="lazy" src="../art/grid/hours.10000.webp" width="330" height="330" alt=""><b>金の扇</b></a></li>
+        </ul>
+      </section>
+      <section class="family" data-family="streak" aria-labelledby="family-streak">
+        <div class="family-head"><h3 id="family-streak">連続日数</h3><p>一日も欠かさず、毎日。</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/streak.3" data-name="新しい芽" data-line="三日目、何かが芽を出しました。" data-more="" data-kind="連続日数"><img loading="lazy" src="../art/grid/streak.3.webp" width="330" height="330" alt=""><b>新しい芽</b></a></li>
+          <li><a href="#awards/streak.7" data-name="七日目" data-line="7日間、一日も欠かさず。" data-more="" data-kind="連続日数"><img loading="lazy" src="../art/grid/streak.7.webp" width="330" height="330" alt=""><b>七日目</b></a></li>
+          <li><a href="#awards/streak.14" data-name="二週間続けて" data-line="二週間、毎日会えました。" data-more="" data-kind="連続日数"><img loading="lazy" src="../art/grid/streak.14.webp" width="330" height="330" alt=""><b>二週間続けて</b></a></li>
+          <li><a href="#awards/streak.30" data-name="伸びゆく竹" data-line="30日、一節ずつ背が伸びました。" data-more="" data-kind="連続日数"><img loading="lazy" src="../art/grid/streak.30.webp" width="330" height="330" alt=""><b>伸びゆく竹</b></a></li>
+          <li><a href="#awards/streak.60" data-name="六十日続けて" data-line="60日、毎日変わらず。" data-more="" data-kind="連続日数"><img loading="lazy" src="../art/grid/streak.60.webp" width="330" height="330" alt=""><b>六十日続けて</b></a></li>
+          <li><a href="#awards/streak.100" data-name="百日の紅葉" data-line="100日、葉が赤く色づきました。" data-more="" data-kind="連続日数"><img loading="lazy" src="../art/grid/streak.100.webp" width="330" height="330" alt=""><b>百日の紅葉</b></a></li>
+          <li><a href="#awards/streak.200" data-name="二百の日々" data-line="200日、一日も途切れることなく。" data-more="" data-kind="連続日数"><img loading="lazy" src="../art/grid/streak.200.webp" width="330" height="330" alt=""><b>二百の日々</b></a></li>
+          <li><a href="#awards/streak.365" data-name="常緑の松" data-line="まる一年、一日も欠かさず。" data-more="" data-kind="連続日数"><img loading="lazy" src="../art/grid/streak.365.webp" width="330" height="330" alt=""><b>常緑の松</b></a></li>
+        </ul>
+      </section>
+      <section class="family" data-family="day" aria-labelledby="family-day">
+        <div class="family-head"><h3 id="family-day">1日の開閉</h3><p>1日のうちの開閉。</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/day.50" data-name="一日花のアサガオ" data-line="花が咲いた一日に、50回開いて閉じました。" data-more="" data-kind="1日の開閉"><img loading="lazy" src="../art/grid/day.50.webp" width="330" height="330" alt=""><b>一日花のアサガオ</b></a></li>
+          <li><a href="#awards/day.100" data-name="寝るまでに百回" data-line="忙しい一日でした。あなたも、スマホも。" data-more="" data-kind="1日の開閉"><img loading="lazy" src="../art/grid/day.100.webp" width="330" height="330" alt=""><b>寝るまでに百回</b></a></li>
+          <li><a href="#awards/day.200" data-name="手放せない" data-line="200回。ほとんど手から離れませんでした。" data-more="" data-kind="1日の開閉"><img loading="lazy" src="../art/grid/day.200.webp" width="330" height="330" alt=""><b>手放せない</b></a></li>
+          <li><a href="#awards/day.300" data-name="三百回" data-line="300回。ヒンジは今日を覚えています。" data-more="" data-kind="1日の開閉"><img loading="lazy" src="../art/grid/day.300.webp" width="330" height="330" alt=""><b>三百回</b></a></li>
+        </ul>
+      </section>
+      <section class="family" data-family="session" aria-labelledby="family-session">
+        <div class="family-head"><h3 id="family-session">ひと続き</h3><p>一度開いて、しばらくそのまま。</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/session.1h" data-name="まるまる1時間" data-line="一度も折りたたまず、1時間。" data-more="" data-kind="ひと続き"><img loading="lazy" src="../art/grid/session.1h.webp" width="330" height="330" alt=""><b>まるまる1時間</b></a></li>
+          <li><a href="#awards/session.2h" data-name="映画一本分" data-line="2時間、映画が一本見られる長さです。" data-more="" data-kind="ひと続き"><img loading="lazy" src="../art/grid/session.2h.webp" width="330" height="330" alt=""><b>映画一本分</b></a></li>
+          <li><a href="#awards/session.4h" data-name="午後のあいだずっと" data-line="そうして午後が過ぎていきました。" data-more="" data-kind="ひと続き"><img loading="lazy" src="../art/grid/session.4h.webp" width="330" height="330" alt=""><b>午後のあいだずっと</b></a></li>
+        </ul>
+      </section>
+      <section class="family" data-family="semifold" aria-labelledby="family-semifold">
+        <div class="family-head"><h3 id="family-semifold">半開き</h3><p>開ききらず、閉じきらず、途中で止める。</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/semifold.10" data-name="半分のところ" data-line="10回、途中で止まりました。" data-more="" data-kind="半開き"><img loading="lazy" src="../art/grid/semifold.10.webp" width="330" height="330" alt=""><b>半分のところ</b></a></li>
+          <li><a href="#awards/semifold.100" data-name="ほどよい開き" data-line="100回、開ききらず、閉じもせず。" data-more="" data-kind="半開き"><img loading="lazy" src="../art/grid/semifold.100.webp" width="330" height="330" alt=""><b>ほどよい開き</b></a></li>
+          <li><a href="#awards/semifold.1000" data-name="中景" data-line="あいだで1000回。もう勝手知ったる場所です。" data-more="" data-kind="半開き"><img loading="lazy" src="../art/grid/semifold.1000.webp" width="330" height="330" alt=""><b>中景</b></a></li>
+        </ul>
+      </section>
+      <section class="family" data-family="angles" aria-labelledby="family-angles">
+        <div class="family-head"><h3 id="family-angles">角度</h3><p>ヒンジが落ち着く角度。</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/angles.all" data-name="分度器" data-line="30°から170°まで、どの段にも立ち寄りました。" data-more="" data-kind="角度"><img loading="lazy" src="../art/grid/angles.all.webp" width="330" height="330" alt=""><b>分度器</b></a></li>
+          <li><a href="#awards/angle.90" data-name="きっちり直角" data-line="多くも少なくもなく、ぴったり90度。" data-more="" data-kind="角度"><img loading="lazy" src="../art/grid/angle.90.webp" width="330" height="330" alt=""><b>きっちり直角</b></a></li>
+        </ul>
+      </section>
+      <section class="family" data-family="habits" aria-labelledby="family-habits">
+        <div class="family-head"><h3 id="family-habits">習慣</h3><p>早朝、夜更かし、ちょっと覗くだけ。</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/early.10" data-name="早起き" data-line="10回の朝、通りはまだ静かでした。" data-more="" data-kind="習慣"><img loading="lazy" src="../art/grid/early.10.webp" width="330" height="330" alt=""><b>早起き</b></a></li>
+          <li><a href="#awards/early.50" data-name="目覚ましの前に" data-line="50回の朝、目覚ましはまだ鳴っていませんでした。" data-more="" data-kind="習慣"><img loading="lazy" src="../art/grid/early.50.webp" width="330" height="330" alt=""><b>目覚ましの前に</b></a></li>
+          <li><a href="#awards/night.10" data-name="夜ふかしフクロウ" data-line="10回の遅い夜、スマホも起きていました。" data-more="" data-kind="習慣"><img loading="lazy" src="../art/grid/night.10.webp" width="330" height="330" alt=""><b>夜ふかしフクロウ</b></a></li>
+          <li><a href="#awards/night.50" data-name="真夜中過ぎ" data-line="50回の夜、みんなが眠るころに。" data-more="" data-kind="習慣"><img loading="lazy" src="../art/grid/night.50.webp" width="330" height="330" alt=""><b>真夜中過ぎ</b></a></li>
+          <li><a href="#awards/glance.100" data-name="ちらっと一目" data-line="100回、ひと目見れば十分でした。" data-more="" data-kind="習慣"><img loading="lazy" src="../art/grid/glance.100.webp" width="330" height="330" alt=""><b>ちらっと一目</b></a></li>
+          <li><a href="#awards/glance.1000" data-name="まばたきの間に" data-line="1000回、さっと来て、さっと去る。" data-more="" data-kind="習慣"><img loading="lazy" src="../art/grid/glance.1000.webp" width="330" height="330" alt=""><b>まばたきの間に</b></a></li>
+          <li><a href="#awards/deep.10" data-name="深い潜水" data-line="10回の潜水、それぞれ1時間以上。" data-more="" data-kind="習慣"><img loading="lazy" src="../art/grid/deep.10.webp" width="330" height="330" alt=""><b>深い潜水</b></a></li>
+          <li><a href="#awards/deep.100" data-name="さらに深く" data-line="100回。水面はもうずっと上です。" data-more="" data-kind="習慣"><img loading="lazy" src="../art/grid/deep.100.webp" width="330" height="330" alt=""><b>さらに深く</b></a></li>
+        </ul>
+      </section>
+      <section class="family" data-family="goal" aria-labelledby="family-goal">
+        <div class="family-head"><h3 id="family-goal">1日の目標</h3><p>目標はあなたが決めます。箱が積み重なっていきます。</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/goal.100" data-name="いっぱいの一箱" data-line="今日の目標で、箱がひとつ満ちました。" data-more="" data-kind="1日の目標"><img loading="lazy" src="../art/grid/goal.100.webp" width="330" height="330" alt=""><b>いっぱいの一箱</b></a></li>
+          <li><a href="#awards/goal.200" data-name="もう一段" data-line="目標の2倍、箱は二段に。" data-more="" data-kind="1日の目標"><img loading="lazy" src="../art/grid/goal.200.webp" width="330" height="330" alt=""><b>もう一段</b></a></li>
+          <li><a href="#awards/goal.300" data-name="三段重ね" data-line="目標の3倍、三つ目の箱もきれいに収まりました。" data-more="" data-kind="1日の目標"><img loading="lazy" src="../art/grid/goal.300.webp" width="330" height="330" alt=""><b>三段重ね</b></a></li>
+          <li><a href="#awards/goal.400" data-name="揺るがぬ四段" data-line="目標の4倍、少しも揺れません。" data-more="" data-kind="1日の目標"><img loading="lazy" src="../art/grid/goal.400.webp" width="330" height="330" alt=""><b>揺るがぬ四段</b></a></li>
+          <li><a href="#awards/goal.500" data-name="てっぺんの金" data-line="目標の5倍、いちばん上は金の箱。" data-more="" data-kind="1日の目標"><img loading="lazy" src="../art/grid/goal.500.webp" width="330" height="330" alt=""><b>てっぺんの金</b></a></li>
+        </ul>
+      </section>
+      <section class="family" data-family="limited" aria-labelledby="family-limited">
+        <div class="family-head"><h3 id="family-limited">期間限定アワード</h3><p>世界の記念日、それぞれに専用のアワード。獲得方法は1週間前にAppがお知らせします。獲得できるアワードは、App Storeアカウントの地域によって異なります。</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/ltd.2027.lunareve" data-name="年越しの夜" data-line="旧暦の大晦日" data-more="2027年2月5日～6日 · 韓国：2月6日～7日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.lunareve.webp" width="330" height="330" alt=""><b>年越しの夜</b><span>旧暦の大晦日<br>2027年2月5日～6日</span></a></li>
+          <li><a href="#awards/ltd.2027.spring7" data-name="未年の新春" data-line="旧正月" data-more="2027年2月6日～12日 · 韓国：2月7日～13日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.spring7.webp" width="330" height="330" alt=""><b>未年の新春</b><span>旧正月<br>2027年2月6日～12日</span></a></li>
+          <li><a href="#awards/ltd.2027.kenkoku" data-name="二月の梅" data-line="建国記念の日（日本）" data-more="2027年2月11日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.kenkoku.webp" width="330" height="330" alt=""><b>二月の梅</b><span>建国記念の日（日本）<br>2027年2月11日</span></a></li>
+          <li><a href="#awards/ltd.2027.valentine" data-name="ふたつ並んで" data-line="2月14日" data-more="2027年2月14日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.valentine.webp" width="330" height="330" alt=""><b>ふたつ並んで</b><span>2月14日<br>2027年2月14日</span></a></li>
+          <li><a href="#awards/ltd.2027.lantern" data-name="灯籠のなぞなぞ" data-line="元宵節" data-more="2027年2月20日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.lantern.webp" width="330" height="330" alt=""><b>灯籠のなぞなぞ</b><span>元宵節<br>2027年2月20日</span></a></li>
+          <li><a href="#awards/ltd.2027.motherlang" data-name="母語" data-line="国際母語デー" data-more="2027年2月21日 · 対象外の地域：バングラデシュ" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.motherlang.webp" width="330" height="330" alt=""><b>母語</b><span>国際母語デー<br>2027年2月21日</span></a></li>
+          <li><a href="#awards/ltd.2027.womensday" data-name="ミモザの小枝" data-line="国際女性デー" data-more="2027年3月8日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.womensday.webp" width="330" height="330" alt=""><b>ミモザの小枝</b><span>国際女性デー<br>2027年3月8日</span></a></li>
+          <li><a href="#awards/ltd.2027.pi" data-name="円周率のリズム" data-line="円周率の日" data-more="2027年3月14日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.pi.webp" width="330" height="330" alt=""><b>円周率のリズム</b><span>円周率の日<br>2027年3月14日</span></a></li>
+          <li><a href="#awards/ltd.2027.stpatrick" data-name="幸運の四つの刻" data-line="聖パトリックの日" data-more="2027年3月17日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.stpatrick.webp" width="330" height="330" alt=""><b>幸運の四つの刻</b><span>聖パトリックの日<br>2027年3月17日</span></a></li>
+          <li><a href="#awards/ltd.2027.hanami" data-name="お花見の日々" data-line="桜の季節（日本）" data-more="2027年3月25日～4月7日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.hanami.webp" width="330" height="330" alt=""><b>お花見の日々</b><span>桜の季節（日本）<br>2027年3月25日～4月7日</span></a></li>
+          <li><a href="#awards/ltd.2027.easter" data-name="隠れた時刻" data-line="イースター" data-more="2027年3月28日 · ギリシャ、キプロス、ルーマニア、ブルガリア：5月2日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.easter.webp" width="330" height="330" alt=""><b>隠れた時刻</b><span>イースター<br>2027年3月28日</span></a></li>
+          <li><a href="#awards/ltd.2027.spaceflight" data-name="地球ひとまわり" data-line="有人宇宙飛行の日" data-more="2027年4月12日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.spaceflight.webp" width="330" height="330" alt=""><b>地球ひとまわり</b><span>有人宇宙飛行の日<br>2027年4月12日</span></a></li>
+          <li><a href="#awards/ltd.2027.earthday" data-name="いつもの半分" data-line="アースデー" data-more="2027年4月22日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.earthday.webp" width="330" height="330" alt=""><b>いつもの半分</b><span>アースデー<br>2027年4月22日</span></a></li>
+          <li><a href="#awards/ltd.2027.bookday" data-name="読みかけのところ" data-line="世界図書・著作権デー" data-more="2027年4月23日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.bookday.webp" width="330" height="330" alt=""><b>読みかけのところ</b><span>世界図書・著作権デー<br>2027年4月23日</span></a></li>
+          <li><a href="#awards/ltd.2027.childrensday" data-name="いないいないばあ" data-line="こどもの日（日本、韓国）" data-more="2027年5月5日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.childrensday.webp" width="330" height="330" alt=""><b>いないいないばあ</b><span>こどもの日（日本、韓国）<br>2027年5月5日</span></a></li>
+          <li><a href="#awards/ltd.2027.europeday" data-name="文字盤の十二" data-line="ヨーロッパ・デー" data-more="2027年5月9日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.europeday.webp" width="330" height="330" alt=""><b>文字盤の十二</b><span>ヨーロッパ・デー<br>2027年5月9日</span></a></li>
+          <li><a href="#awards/ltd.2027.520" data-name="五二〇" data-line="5月20日" data-more="2027年5月20日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.520.webp" width="330" height="330" alt=""><b>五二〇</b><span>5月20日<br>2027年5月20日</span></a></li>
+          <li><a href="#awards/ltd.2027.repubblica" data-name="時の鐘" data-line="イタリア共和国記念日" data-more="2027年6月2日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.repubblica.webp" width="330" height="330" alt=""><b>時の鐘</b><span>イタリア共和国記念日<br>2027年6月2日</span></a></li>
+          <li><a href="#awards/ltd.2027.oceans" data-name="波を起こして" data-line="世界海洋デー" data-more="2027年6月8日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.oceans.webp" width="330" height="330" alt=""><b>波を起こして</b><span>世界海洋デー<br>2027年6月8日</span></a></li>
+          <li><a href="#awards/ltd.2027.duanwu" data-name="そろう櫂" data-line="端午節" data-more="2027年6月9日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.duanwu.webp" width="330" height="330" alt=""><b>そろう櫂</b><span>端午節<br>2027年6月9日</span></a></li>
+          <li><a href="#awards/ltd.2027.yoga" data-name="三つのポーズ" data-line="国際ヨガの日" data-more="2027年6月21日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.yoga.webp" width="330" height="330" alt=""><b>三つのポーズ</b><span>国際ヨガの日<br>2027年6月21日</span></a></li>
+          <li><a href="#awards/ltd.2027.midsummer" data-name="短い夜" data-line="夏至祭" data-more="2027年6月23日～26日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.midsummer.webp" width="330" height="330" alt=""><b>短い夜</b><span>夏至祭<br>2027年6月23日～26日</span></a></li>
+          <li><a href="#awards/ltd.2027.tanabata" data-name="また明日、同じ時間に" data-line="七夕（日本）" data-more="2027年7月1日～7日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.tanabata.webp" width="330" height="330" alt=""><b>また明日、同じ時間に</b><span>七夕（日本）<br>2027年7月1日～7日</span></a></li>
+          <li><a href="#awards/ltd.2027.july4" data-name="花火の夜空" data-line="アメリカ独立記念日" data-more="2027年7月4日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.july4.webp" width="330" height="330" alt=""><b>花火の夜空</b><span>アメリカ独立記念日<br>2027年7月4日</span></a></li>
+          <li><a href="#awards/ltd.2027.fetenationale" data-name="フィナーレまで" data-line="フランス革命記念日" data-more="2027年7月14日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.fetenationale.webp" width="330" height="330" alt=""><b>フィナーレまで</b><span>フランス革命記念日<br>2027年7月14日</span></a></li>
+          <li><a href="#awards/ltd.2027.friendship" data-name="分かち合いたいこと" data-line="国際フレンドシップ・デー" data-more="2027年7月30日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.friendship.webp" width="330" height="330" alt=""><b>分かち合いたいこと</b><span>国際フレンドシップ・デー<br>2027年7月30日</span></a></li>
+          <li><a href="#awards/ltd.2027.qixi" data-name="かささぎの橋" data-line="中国の七夕" data-more="2027年8月8日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.qixi.webp" width="330" height="330" alt=""><b>かささぎの橋</b><span>中国の七夕<br>2027年8月8日</span></a></li>
+          <li><a href="#awards/ltd.2027.gwangbok" data-name="朝と夕" data-line="韓国の光復節" data-more="2027年8月15日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.gwangbok.webp" width="330" height="330" alt=""><b>朝と夕</b><span>韓国の光復節<br>2027年8月15日</span></a></li>
+          <li><a href="#awards/ltd.2027.midautumn" data-name="月のうさぎ" data-line="中秋節" data-more="2027年9月15日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.midautumn.webp" width="330" height="330" alt=""><b>月のうさぎ</b><span>中秋節<br>2027年9月15日</span></a></li>
+          <li><a href="#awards/ltd.2027.guoqing" data-name="十月の夜明け" data-line="中国の国慶節" data-more="2027年10月1日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.guoqing.webp" width="330" height="330" alt=""><b>十月の夜明け</b><span>中国の国慶節<br>2027年10月1日</span></a></li>
+          <li><a href="#awards/ltd.2027.einheit" data-name="二つでひとつ" data-line="ドイツ統一の日" data-more="2027年10月3日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.einheit.webp" width="330" height="330" alt=""><b>二つでひとつ</b><span>ドイツ統一の日<br>2027年10月3日</span></a></li>
+          <li><a href="#awards/ltd.2027.chongyang" data-name="五段の上り" data-line="重陽の節句" data-more="2027年10月8日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.chongyang.webp" width="330" height="330" alt=""><b>五段の上り</b><span>重陽の節句<br>2027年10月8日</span></a></li>
+          <li><a href="#awards/ltd.2027.hangul" data-name="二十四の文字" data-line="ハングルの日" data-more="2027年10月9日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.hangul.webp" width="330" height="330" alt=""><b>二十四の文字</b><span>ハングルの日<br>2027年10月9日</span></a></li>
+          <li><a href="#awards/ltd.2027.fiestanacional" data-name="正午のひと休み" data-line="スペインのナショナルデー" data-more="2027年10月12日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.fiestanacional.webp" width="330" height="330" alt=""><b>正午のひと休み</b><span>スペインのナショナルデー<br>2027年10月12日</span></a></li>
+          <li><a href="#awards/ltd.2027.halloween" data-name="戸口のコウモリ" data-line="ハロウィーン" data-more="2027年10月31日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.halloween.webp" width="330" height="330" alt=""><b>戸口のコウモリ</b><span>ハロウィーン<br>2027年10月31日</span></a></li>
+          <li><a href="#awards/ltd.2027.thanksgiving" data-name="一緒の時間" data-line="感謝祭（アメリカ）" data-more="2027年11月25日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.thanksgiving.webp" width="330" height="330" alt=""><b>一緒の時間</b><span>感謝祭（アメリカ）<br>2027年11月25日</span></a></li>
+          <li><a href="#awards/ltd.2027.advent" data-name="指折り数えて" data-line="アドベント" data-more="2027年12月1日～24日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.advent.webp" width="330" height="330" alt=""><b>指折り数えて</b><span>アドベント<br>2027年12月1日～24日</span></a></li>
+          <li><a href="#awards/ltd.2027.mountain" data-name="もう少し高く" data-line="国際山岳デー" data-more="2027年12月11日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.mountain.webp" width="330" height="330" alt=""><b>もう少し高く</b><span>国際山岳デー<br>2027年12月11日</span></a></li>
+          <li><a href="#awards/ltd.2027.dongzhi" data-name="長い夜を数えて" data-line="冬至" data-more="2027年12月22日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.dongzhi.webp" width="330" height="330" alt=""><b>長い夜を数えて</b><span>冬至<br>2027年12月22日</span></a></li>
+          <li><a href="#awards/ltd.2027.joya" data-name="百八つ" data-line="年の瀬（日本）" data-more="2027年12月25日～31日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.joya.webp" width="330" height="330" alt=""><b>百八つ</b><span>年の瀬（日本）<br>2027年12月25日～31日</span></a></li>
+          <li><a href="#awards/ltd.2027.newyear" data-name="ひらく一年" data-line="お正月" data-more="2027年12月31日～2028年1月1日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2027.newyear.webp" width="330" height="330" alt=""><b>ひらく一年</b><span>お正月<br>2027年12月31日～2028年1月1日</span></a></li>
+          <li><a href="#awards/ltd.2028.spring7" data-name="日ごとにひとつ" data-line="旧正月" data-more="2028年1月26日～2月1日 · 韓国：1月27日～2月2日" data-kind="期間限定アワード"><img loading="lazy" src="../art/grid/ltd.2028.spring7.webp" width="330" height="330" alt=""><b>日ごとにひとつ</b><span>旧正月<br>2028年1月26日～2月1日</span></a></li>
+        </ul>
+      </section>
+      <div class="looks"><div><h3>ひとつの鶴、ふたつの紙</h3><p>「かすみ」はAppに最初から付いています。夜明けの空のように、上から下へ色が移ろいます。「和紙」はProに含まれる、深い色の手漉きの紙です。Appでいつでも切り替えられます。</p></div>
+        <div class="looks-pair paper-choice" role="radiogroup" aria-label="アワードのテーマ"><label><input type="radio" name="paper-pair" value="bokashi" aria-label="かすみ" checked><img loading="lazy" src="../art/crane/kasumi.webp" width="1000" height="1000" alt="「かすみ」の鶴"><span>かすみ</span></label><label><input type="radio" name="paper-pair" value="original" aria-label="和紙"><img loading="lazy" src="../art/crane/washi.webp" width="1000" height="1000" alt="「和紙」の鶴"><span>和紙</span></label></div></div>
+    </div>
+  </section>
+
+  <!-- The pictures of the app: art/screens/, names as screens-tool/make.py writes them. Replace the files, not the page. -->
+  <section class="panel" id="features" data-is="straw" data-title="機能 · Fold Count+">
+    <div class="panel-in wrap">
+      <div class="head"><h2>iPhone Duoのために</h2></div>
+      <div class="features">
+        <div class="feature-tabs" role="tablist" aria-label="機能">
+          <button type="button" role="tab" value="displays" id="ftab-displays" aria-controls="feature-displays" aria-selected="true">ふたつの画面</button>
+          <button type="button" role="tab" value="island" id="ftab-island" aria-controls="feature-island" aria-selected="false">Dynamic Island</button>
+          <button type="button" role="tab" value="history" id="ftab-history" aria-controls="feature-history" aria-selected="false">履歴と時計</button>
+          <button type="button" role="tab" value="angles" id="ftab-angles" aria-controls="feature-angles" aria-selected="false">角度</button>
+          <button type="button" role="tab" value="habits" id="ftab-habits" aria-controls="feature-habits" aria-selected="false">習慣とバッテリー</button>
+          <button type="button" role="tab" value="recap" id="ftab-recap" aria-controls="feature-recap" aria-selected="false">ふりかえりカード</button>
+          <button type="button" role="tab" value="themes" id="ftab-themes" aria-controls="feature-themes" aria-selected="false">テーマ</button>
+          <button type="button" role="tab" value="elsewhere" id="ftab-elsewhere" aria-controls="feature-elsewhere" aria-selected="false">iPad、Mac、Watch</button>
+        </div>
+        <div>
+          <article class="feature on" id="feature-displays" role="tabpanel" aria-labelledby="ftab-displays">
+            <div class="feature-words"><h3>開けば広々、閉じればすっきり</h3><p class="lead">内側の画面ではカードが2列に並び、折り目を避けて配置されます。外側の画面では、同じ数字が片手に収まります。</p></div>
+            <div class="shots"><div class="pair"><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/dashboard-inner-ja-night.webp"><img src="../art/screens/dashboard-inner-ja-day.webp" width="1600" height="1162" style="--r:1.3769" loading="lazy" alt="iPhone Duoの内側の画面のFold Count+。左に今日の回数と履歴、右にアワードと角度"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/dashboard-outer-ja-night.webp"><img src="../art/screens/dashboard-outer-ja-day.webp" width="840" height="1170" style="--r:0.7179" loading="lazy" alt="外側の画面に表示された同じ内容"></picture></div></div>
+          </article>
+          <article class="feature" id="feature-island" role="tabpanel" aria-labelledby="ftab-island">
+            <div class="feature-words"><h3>ほかのことをしながらでも見える</h3><p class="lead">今日の回数はDynamic Islandに表示され続けます。内側の画面でも、外側の画面でも、半開きでも。</p></div>
+            <div class="shots"><div class="pair"><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/island-inner-ja-night.webp"><img src="../art/screens/island-inner-ja-day.webp" width="1600" height="1162" style="--r:1.3769" loading="lazy" alt="iPhone Duoの内側の画面のホーム画面。Fold Count+のウィジェットと、Dynamic Islandに今日の展開28回"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/island-outer-ja-night.webp"><img src="../art/screens/island-outer-ja-day.webp" width="840" height="1170" style="--r:0.7179" loading="lazy" alt="外側の画面で拡大したDynamic Island。展開28回、折りたたみ28回、内側の画面の時間を表示"></picture></div></div>
+          </article>
+          <article class="feature" id="feature-history" role="tabpanel" aria-labelledby="ftab-history">
+            <div class="feature-words"><h3>24時間を、時計のかたちに</h3><p class="lead">時計は、今日、開いていた時間、閉じていた時間、半開きだった時間を示します。7日間、30日間、1年間、累計もふりかえれます。</p></div>
+            <div class="shots"><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/dashboard-upright-ja-night.webp"><img src="../art/screens/dashboard-upright-ja-day.webp" width="1120" height="1541" style="--r:0.7268" loading="lazy" alt="縦に持った内側の画面。今日の24時間の時計、合計、アワード、角度"></picture></div>
+          </article>
+          <article class="feature" id="feature-angles" role="tabpanel" aria-labelledby="ftab-angles">
+            <div class="feature-words"><h3>途中も、ひとつの記録</h3><p class="lead">Fold Count+を画面に表示したまま、iPhone Duoを途中まで開いて3秒保つと、半開きとして数えます。「角度」では、どこで止めることが多いかがわかります。</p></div>
+            <div class="shots"><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/angles-inner-ja-night.webp"><img src="../art/screens/angles-inner-ja-day.webp" width="1600" height="1162" style="--r:1.3769" loading="lazy" alt="角度のカード：最も多いのは95〜100°、平均101°"></picture></div>
+          </article>
+          <article class="feature" id="feature-habits" role="tabpanel" aria-labelledby="ftab-habits">
+            <div class="feature-words"><h3>つい手が伸びる時間帯</h3><p class="lead">1週間の1時間ごとにマスがひとつ。色が濃いほど、よく開いています。Proなら、「バッテリー」が展開時と折りたたみ時の減る速さを推定します。</p></div>
+            <div class="shots"><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/habits-upright-ja-night.webp"><img src="../art/screens/habits-upright-ja-day.webp" width="1120" height="1541" style="--r:0.7268" loading="lazy" alt="「習慣」と「バッテリー」のカード"></picture></div>
+          </article>
+          <article class="feature" id="feature-recap" role="tabpanel" aria-labelledby="ftab-recap">
+            <div class="feature-words"><h3>ひと区切りの日々を、1枚の絵に</h3><p class="lead">1週間や1か月をカードにして、共有することも、残すこともできます。過去の週や月のカードはProに含まれます。</p></div>
+            <div class="shots"><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/recap-outer-ja-night.webp"><img src="../art/screens/recap-outer-ja-day.webp" width="840" height="1170" style="--r:0.7179" loading="lazy" alt="外側の画面のふりかえりカード"></picture></div>
+          </article>
+          <article class="feature" id="feature-themes" role="tabpanel" aria-labelledby="ftab-themes">
+            <div class="feature-words"><h3>昼の顔と、夜の顔</h3><p class="lead">テーマで変わるのは色だけではありません。グラフも、隅の小さな飾りも変わります。「パール」などはProに含まれます。</p>
+              <div class="swatches" role="group" aria-label="表示するテーマを選択"><button type="button" value="pearl-day" aria-pressed="true"><i style="--a:#F4EEF6;--b:#B8650F"></i>昼のパール</button><button type="button" value="pearl-night" aria-pressed="false"><i style="--a:#232838;--b:#F0A04B"></i>夜のパール</button><button type="button" value="fireworks" aria-pressed="false"><i style="--a:#2A1240;--b:#F07AB8"></i>ミッドナイト・ファイアワークス</button><button type="button" value="christmas" aria-pressed="false"><i style="--a:#DDEFE1;--b:#2E8B57"></i>クリスマス</button><button type="button" value="gilded" aria-pressed="false"><i style="--a:#F7EBD6;--b:#8E1F33"></i>ギルデッド・ベルベット</button></div></div>
+            <div class="shots"><figure class="theme on" data-theme="pearl-day"><img src="../art/screens/theme-pearl-day-inner-ja.webp" width="1600" height="1162" style="--r:1.3769" loading="lazy" alt="テーマ：昼のパール"><figcaption>昼のパール</figcaption></figure><figure class="theme" data-theme="pearl-night"><img src="../art/screens/theme-pearl-night-inner-ja.webp" width="1600" height="1162" style="--r:1.3769" loading="lazy" alt="テーマ：夜のパール"><figcaption>夜のパール</figcaption></figure><figure class="theme" data-theme="fireworks"><img src="../art/screens/theme-fireworks-inner-ja.webp" width="1600" height="1162" style="--r:1.3769" loading="lazy" alt="テーマ：ミッドナイト・ファイアワークス"><figcaption>ミッドナイト・ファイアワークス</figcaption></figure><figure class="theme" data-theme="christmas"><img src="../art/screens/theme-christmas-inner-ja.webp" width="1600" height="1162" style="--r:1.3769" loading="lazy" alt="テーマ：クリスマス"><figcaption>クリスマス</figcaption></figure><figure class="theme" data-theme="gilded"><img src="../art/screens/theme-gilded-inner-ja.webp" width="1600" height="1162" style="--r:1.3769" loading="lazy" alt="テーマ：ギルデッド・ベルベット"><figcaption>ギルデッド・ベルベット</figcaption></figure></div>
+          </article>
+          <article class="feature" id="feature-elsewhere" role="tabpanel" aria-labelledby="ftab-elsewhere">
+            <div class="feature-words"><h3>どこでも、同じ数字</h3><p class="lead">Proなら、カウントとアワードがあなた専用のiCloudを通じてiPad、Mac、Apple Watchに届きます。カウントそのものはiPhone Duoで行います。</p></div>
+            <div class="shots"><div class="others"><figure><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/mac-night-ja.webp"><img src="../art/screens/mac-ja.webp" width="1600" height="1032" style="--r:1.5504" loading="lazy" alt="MacのFold Count+"></picture><figcaption>Mac</figcaption></figure><figure><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/ipad-night-ja.webp"><img src="../art/screens/ipad-ja.webp" width="1100" height="1466" style="--r:0.7503" loading="lazy" alt="iPadのFold Count+"></picture><figcaption>iPad</figcaption></figure><figure class="watch"><img src="../art/screens/watch-ja.webp" width="422" height="514" style="--r:0.8210" loading="lazy" alt="Apple Watchのアワード：地球ひとまわり"><figcaption>Apple Watch</figcaption></figure></div></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="support" data-is="mint" data-title="サポート · Fold Count+">
+    <div class="panel-in wrap">
+      <div class="head"><h2>お困りですか？</h2>
+        <p class="lead">ご質問、不具合、アイデアがあれば、<a href="#feedback">お手紙をお書きください</a>。<a href="mailto:fayne.tien@gmail.com">fayne.tien@gmail.com</a>へのメールでもかまいません。iPhoneの機種とiOSのバージョンもお知らせください。</p></div>
+      <div class="support">
+        <section aria-labelledby="setup"><h3 id="setup">自動カウントを設定</h3>
+          <p>Fold Count+は、開いている間はカウントします。Fold Count+を閉じていても、再起動後でも、すべての開閉を数えるには、ショートカットのオートメーションを一度だけ2つ作成してください。iOS 27.2以降が必要です。</p>
+          <div class="card" id="quick"><h4>クイック設定</h4><ol class="steps">
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>2つのオートメーションを追加</strong>Fold Count+で、「自動カウント」カードの「ガイド」をタップします。「クイック設定」で「Unfold」オートメーションを追加、次に「Fold」オートメーションを追加の順にタップします。それぞれ「ショートカットを入手」をタップし、次に「ショートカットを追加」をタップします。</label></li>
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>「オートメーション」を開く</strong>ガイドに戻り、「オートメーション」を開くボタンをタップします。</label>
+                <a class="button plain" data-iphone="shortcuts://automations" hidden>「オートメーション」を開く</a>
+                <p class="soft">「ショートカット」に「すべてのショートカット」が表示される場合は、‹をタップしてから「オートメーション」をタップします。iPhoneを開いているときは、「オートメーション」はサイドバーにあります。</p>
+                <p class="path" aria-hidden="true"><span class="back"><svg viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></svg></span><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span class="row"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg>オートメーション<svg viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></svg></span></p></li>
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>2つともオンにする</strong>次に「ショートカット」App を開き、「Unfold」と「Fold」の両方で「オートメーション」をオンにします。追加直後はオフになっています。</label></li>
+            </ol>
+            <p class="soft after">一度閉じて開いてから、Fold Count+を開きます。「自動カウント」の最終実行が「たった今」になっていれば完了です。</p></div>
+          <details class="card by-hand" id="hand"><summary><h4>または自分で設定</h4><span class="soft">iOS 27 での手順</span></summary><ol class="steps">
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>ショートカットを開く。</strong>「ショートカット」App を開き、「+」をタップして新規ショートカットを作成します。</label></li>
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>自分で作成。</strong>「ショートカットを説明」と表示されたら、その横の「✕」をタップします。エディタが開かない場合は「編集」をタップします。</label></li>
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>「開いたまたは閉じた」トリガを追加。</strong>アクションパネルで「オートメーション」をタップし、「ディスプレイ」までスクロールして「開いたまたは閉じた」をタップしてから「追加」をタップします。</label></li>
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>「開いた」を選択。</strong>ショートカットの先頭が「iPhone が開いたとき」になっているはずです。違う語句になっている場合は、その語句をタップして「開いた」を選択します。「通知」はオフのままにします。</label></li>
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>Fold Count+ のアクションを追加。</strong>アクションパネルで App の一覧を「Fold Count+」までスクロールしてタップし、「開閉を記録」をタップします。ショートカットに「展開を記録」と表示されます。</label></li>
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>名前を「展開」にする。</strong>上部のショートカット名をタップして「名称変更」を選択し、「展開」と入力して「完了」をタップします。その後、前の画面に戻ります。</label></li>
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>「閉じた」でも同様に設定。</strong>手順 1〜6 と同じ方法で 2 つ目のショートカットを作成します。ただし、手順 4 では「閉じた」を選択し、「展開」をタップして「折りたたみ」に変更し、名前は「折りたたみ」にします。</label></li>
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>動作を確認。</strong>iPhoneを閉じて開いてから、Fold Count+を開きます。「自動カウント」の最終実行が「たった今」になっていれば完了です。</label></li>
+            </ol></details>
+          <p class="soft under-card">お使いのiPhoneの「ショートカット」Appでは、表記が少し異なる場合があります。</p>
+        </section>
+        <div class="stack">
+          <section aria-labelledby="faq"><h3 id="faq">よくある質問</h3>
+            <div class="find" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><input type="search" autocomplete="off" aria-label="回答を検索" placeholder="検索（例：「iCloud」）"></div>
+            <p class="found soft" role="status"></p>
+            <div class="answers">
+              <details><summary>カウントがゼロに戻ったのはなぜですか？</summary><p>Fold Count+ Proがない場合、カウントはAppの起動中だけ保持されます。Fold Count+が終了したとき（iOSがバックグラウンドで終了した場合を含みます）や、iPhoneを再起動したときに消去されます。Fold Count+ Proはすべてのカウントを保存します。</p></details>
+              <details><summary>Fold Count+ Proを復元するには？</summary><p>Fold Count+を開き、「Pro のロックを解除」、続けて「購入を復元」をタップします。登録または購入に使ったApple Accountをお使いください。月額プランと買い切りプランはどちらもファミリー共有に対応しており、ファミリーグループのメンバーもProを使えます。</p></details>
+              <details><summary>月額プランを解約するには？</summary><p>Fold Count+で「設定」を開き、「サブスクリプションを管理」をタップします。「設定」Appを開き、自分の名前をタップしてから「サブスクリプション」をタップする方法もあります。Proは、支払い済みの月の終わりまで使えます。保存したカウントはiCloudに残り、再び登録するか買い切りプランを購入すると戻ります。</p></details>
+              <details><summary>月額プランから買い切りプランに切り替えられますか？</summary><p>はい。Fold Count+で「設定」を開き、「買い切りプランに切り替え」をタップします。そのあと、再度請求されないように「サブスクリプションを管理」から月額プランを解約してください。</p></details>
+              <details><summary>カウントが同期されません</summary><p>同期には、Fold Count+ Pro、iCloudアカウント、そして「設定」AppでFold Count+のiCloudがオンになっていることが必要です。iCloudを使えないとき、Fold Count+には「iCloud がオフです」と表示されます。同期には数分かかることがあり、再インストール直後は特に時間がかかります。</p></details>
+              <details><summary>「自動カウント」に未実行と表示されます</summary><p><a data-iphone="shortcuts://automations">ショートカットの「オートメーション」</a>を開き、2つのオートメーションがオンになっていることを確認します。「すべてのショートカット」が表示される場合は、閉じた状態なら‹をタップしてから「オートメーション」をタップします。開いた状態では「オートメーション」はサイドバーにあります。Fold Count+を削除して再インストールしたあとは、オートメーションにFold Count+のアクションを追加し直す必要がある場合があります。</p></details>
+              <details><summary>ウィジェットに鍵が表示されます</summary><p>ウィジェットは保存されたカウントを表示するため、Fold Count+ Proが必要です。</p></details>
+              <details><summary>何が「展開」として数えられますか？</summary><p>iPhoneを閉じた状態から開くたびに数えます。「設定 › カウント対象」で、展開だけを数えるか、展開と折りたたみの両方を数えるかを選べます。</p></details>
+              <details><summary>1日の目標では何を数えますか？</summary><p>「設定 › カウント対象」で選んだものです。展開だけ、または展開と折りたたみの両方です。</p></details>
+              <details><summary>アワードとは？ Proは必要ですか？</summary><p>アワードは、iPhone Duoを使うことで獲得できる紙のバッジです。無料で、iPhoneに残ります。Appで開いて、2本指で拡大し、1本指で回せます。Fold Count+ Proなら、さらにiCloudにも保存され、再インストール後に復元され、iPad、Mac、Apple Watchにも表示され、これまでの記録も反映されます。</p></details>
+              <details><summary>「バッテリー」にまだ数値が出ないのはなぜですか？</summary><p>「バッテリー」はFold Count+ Proの機能で、約1週間の使用が必要です。iOSはバッテリー残量を5%刻みで通知するため、数値は推定値です。</p></details>
+              <details><summary>リセットするとアワードも削除されますか？</summary><p>いいえ。「すべてのカウントをリセット」はカウントを削除します。獲得済みのアワードは残ります。</p></details>
+              <details><summary>データを削除するには？</summary><p>Fold Count+で「設定」を開き、「すべてのカウントをリセット」をタップします。Fold Count+ Proの場合はiCloudからも削除され、ほかのデバイスも次の同期時に削除します。ほかのデバイスがオフラインで、リセットを受け取る前に記録したカウントも削除されることがあります。獲得済みのアワード、1日の目標、その月のチャレンジは残ります。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p></details>
+            </div>
+            <p class="none card" hidden>その言葉を含む回答はありません。<a href="#feedback">お手紙でお尋ねください</a>。</p>
+          </section>
+          <section aria-labelledby="needs"><h3 id="needs">動作条件</h3>
+            <p>カウントにはiOS 27.1以降を搭載したiPhone Duoが必要です。Fold Count+ Proなら、ほかのiPhoneでも、iPhone DuoからiCloudで同期されたカウントとアワードを表示できます。</p></section>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="feedback" data-is="dusk" data-title="ご意見 · Fold Count+">
+    <div class="panel-in wrap desk">
+      <div class="head"><h2>お手紙をお書きください</h2><p class="lead">困ったこと、思いついたこと、こんなアワードがほしいという願いも、こちらへどうぞ。</p></div>
+      <div class="letter-wrap">
+        <form class="letter" id="letter" action="mailto:fayne.tien@gmail.com" method="post" enctype="text/plain">
+          <fieldset aria-describedby="wrong-kind"><legend>内容</legend>
+            <div class="kinds">
+              <label><input type="radio" name="kind" value="problem"><span><img loading="lazy" src="../art/grid/ltd.2027.halloween.webp" width="330" height="330" alt="">不具合</span></label>
+              <label><input type="radio" name="kind" value="idea"><span><img loading="lazy" src="../art/grid/hours.1.webp" width="330" height="330" alt="">アイデア</span></label>
+              <label><input type="radio" name="kind" value="praise"><span><img loading="lazy" src="../art/grid/unfolds.100.webp" width="330" height="330" alt="">うれしい声</span></label>
+              <label><input type="radio" name="kind" value="award"><span><img loading="lazy" src="../art/grid/ltd.2027.hanami.webp" width="330" height="330" alt="">ほしいアワード</span></label>
+            </div><p class="wrong" id="wrong-kind" role="alert"></p></fieldset>
+          <div><label class="name" for="f-message">メッセージ</label><textarea id="f-message" name="message" rows="7" required aria-describedby="wrong-message" placeholder="うまくいかなかった場合：何をして、何が表示されましたか？"></textarea>
+            <div class="under"><p class="wrong" id="wrong-message" role="alert"></p><span class="count"></span></div></div>
+          <div><label class="name" for="f-email">返信先メール <small>ご希望の場合のみ</small></label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" aria-describedby="wrong-email" placeholder="name@example.com"><p class="wrong" id="wrong-email" role="alert"></p></div>
+          <fieldset><legend>おわかりでしたら</legend><div class="three">
+              <div><label class="name" for="f-app">Appのバージョン</label><select id="f-app" name="app"><option value="">指定しない</option><option value="2.0">2.0</option><option value="1.3.1">1.3.1</option><option value="1.3">1.3</option><option value="older">それ以前</option></select></div>
+              <div><label class="name" for="f-device">デバイス</label><select id="f-device" name="device"><option value="">指定しない</option><option value="iPhone Duo">iPhone Duo</option><option value="other iPhone">その他のiPhone</option><option value="iPad">iPad</option><option value="Mac">Mac</option><option value="Apple Watch">Apple Watch</option></select></div>
+              <div><label class="name" for="f-ios">iOSのバージョン</label><select id="f-ios" name="ios"><option value="">指定しない</option><option value="27.3">iOS 27.3</option><option value="27.2">iOS 27.2</option><option value="27.1">iOS 27.1</option><option value="newer">それ以降</option><option value="older">それ以前</option></select></div>
+            </div></fieldset>
+          <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <div class="links"><button class="button" type="submit">メールAppで開く</button><button class="button plain copy" type="button">本文をコピー</button></div>
+          <p class="what">お手紙はfayne.tien@gmail.comに届きます。</p>
+        </form>
+        <div class="letter thanks" id="thanks" hidden>
+          <div class="turn" role="img" aria-label="紙のアワード：分かち合いたいこと"></div>
+          <h3 tabindex="-1" data-if="mail">お手紙の準備ができました。あと一歩です</h3><h3 tabindex="-1" data-if="posted">届きました。ありがとうございます</h3><h3 tabindex="-1" data-if="failed">送信できませんでした</h3>
+          <p data-if="mail">メールAppが開いているはずです。そこから送信すれば、こちらに届きます。お時間をいただき、ありがとうございます。</p>
+          <p data-if="posted">大切に読みます。アドレスを残していただいた場合は、そちらに返信します。</p>
+          <p data-if="failed">接続が切れたのかもしれません。入力した内容はここに残っています。メールで送るか、コピーしてください。</p>
+          <div class="links"><button class="button reopen" type="button" data-if="mail failed">メールAppを開く</button><button class="button plain copy" type="button" data-if="mail failed">本文をコピー</button><button class="button plain back" type="button" data-if="mail failed">お手紙に戻る</button><button class="button plain another" type="button" data-if="posted mail">もう一通書く</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<dialog class="stage" aria-labelledby="stage-name">
+  <div class="room" aria-hidden="true"><div class="panes"><i></i></div><div class="twig far"><i></i></div><div class="twig near"><i></i></div></div>
+  <div class="stage-in">
+    <div class="stage-bar"><button class="round close" type="button" aria-label="閉じる"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div><a class="round" data-languages href="#languages" aria-label="言語"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c4.6 4.6 4.6 12.4 0 17M12 3.5c-4.6 4.6-4.6 12.4 0 17"/></svg></a><button class="round before" type="button" aria-label="前のアワード"><svg viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></svg></button><button class="round after" type="button" aria-label="次のアワード"><svg viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></svg></button></div></div>
+    <div class="turn" role="img"></div>
+    <div class="stage-words"><p class="kind"></p><h2 id="stage-name" tabindex="-1"></h2><p class="line"></p><p class="more"></p>
+      <div class="links"><button class="button again" type="button">もう一度折る</button><button class="button plain flip" type="button">裏返す</button></div>
+      <div class="paper-choice paper-switch" role="radiogroup" aria-label="アワードのテーマ"><label><input type="radio" name="paper-stage" value="bokashi" checked><img data-own loading="lazy" src="../art/grid/unfolds.1000.webp" width="330" height="330" alt=""><span>かすみ</span></label><label><input type="radio" name="paper-stage" value="original"><img data-own loading="lazy" src="../art/washi/grid/unfolds.1000.webp" width="330" height="330" alt=""><span>和紙</span></label></div></div>
+  </div>
+</dialog>
+<dialog class="languages" id="languages" aria-labelledby="languages-title">
+  <div class="languages-sheet">
+    <div class="languages-head"><h2 id="languages-title" tabindex="-1">言語</h2><a class="round" data-close href="#main" aria-label="閉じる"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></a></div>
+    <section class="languages-region languages-own" hidden><h3>おすすめ</h3><ul></ul></section>
+    <div class="languages-all"><div class="asia">
+      <section class="languages-region"><h3>アジア太平洋</h3><ul><li><a href="../zh-Hans/" lang="zh-Hans" hreflang="zh-Hans"><span>简体中文</span></a></li><li><a href="../zh-Hant/" lang="zh-Hant" hreflang="zh-Hant"><span>繁體中文</span></a></li><li><a href="../ja/" lang="ja" hreflang="ja" aria-current=true><span>日本語</span></a></li><li><a href="../ko/" lang="ko" hreflang="ko"><span>한국어</span></a></li><li><a href="../hi/" lang="hi" hreflang="hi"><span>हिन्दी</span></a></li><li><a href="../id/" lang="id" hreflang="id"><span>Bahasa Indonesia</span></a></li><li><a href="../ms/" lang="ms" hreflang="ms"><span>Bahasa Melayu</span></a></li><li><a href="../fil/" lang="fil" hreflang="fil"><span>Filipino</span></a></li><li><a href="../vi/" lang="vi" hreflang="vi"><span>Tiếng Việt</span></a></li><li><a href="../th/" lang="th" hreflang="th"><span>ไทย</span></a></li></ul></section>
+    </div><div class="between">
+      <section class="languages-region"><h3>中東・アフリカ</h3><ul><li><a href="../ar/" lang="ar" hreflang="ar"><span dir="rtl">العربية</span></a></li><li><a href="../he/" lang="he" hreflang="he"><span dir="rtl">עברית</span></a></li></ul></section>
+      <section class="languages-region"><h3>南北アメリカ</h3><ul><li><a href="../" lang="en" hreflang="en"><span>English</span></a></li><li><a href="../es/" lang="es" hreflang="es"><span>Español</span></a></li><li><a href="../fr/" lang="fr" hreflang="fr"><span>Français</span></a></li><li><a href="../pt-BR/" lang="pt-BR" hreflang="pt-BR"><span>Português (Brasil)</span></a></li></ul></section>
+    </div><div class="europe">
+      <section class="languages-region"><h3>ヨーロッパ</h3><ul><li><a href="../ca/" lang="ca" hreflang="ca"><span>Català</span></a></li><li><a href="../cs/" lang="cs" hreflang="cs"><span>Čeština</span></a></li><li><a href="../da/" lang="da" hreflang="da"><span>Dansk</span></a></li><li><a href="../de/" lang="de" hreflang="de"><span>Deutsch</span></a></li><li><a href="../et/" lang="et" hreflang="et"><span>Eesti</span></a></li><li><a href="../" lang="en" hreflang="en"><span>English</span></a></li><li><a href="../es/" lang="es" hreflang="es"><span>Español</span></a></li><li><a href="../fr/" lang="fr" hreflang="fr"><span>Français</span></a></li><li><a href="../hr/" lang="hr" hreflang="hr"><span>Hrvatski</span></a></li><li><a href="../is/" lang="is" hreflang="is"><span>Íslenska</span></a></li><li><a href="../it/" lang="it" hreflang="it"><span>Italiano</span></a></li><li><a href="../lv/" lang="lv" hreflang="lv"><span>Latviešu</span></a></li><li><a href="../lt/" lang="lt" hreflang="lt"><span>Lietuvių</span></a></li><li><a href="../hu/" lang="hu" hreflang="hu"><span>Magyar</span></a></li><li><a href="../nl/" lang="nl" hreflang="nl"><span>Nederlands</span></a></li><li><a href="../nb/" lang="nb" hreflang="nb"><span>Norsk bokmål</span></a></li><li><a href="../pl/" lang="pl" hreflang="pl"><span>Polski</span></a></li><li><a href="../pt-PT/" lang="pt-PT" hreflang="pt-PT"><span>Português (Portugal)</span></a></li><li><a href="../ro/" lang="ro" hreflang="ro"><span>Română</span></a></li><li><a href="../sk/" lang="sk" hreflang="sk"><span>Slovenčina</span></a></li><li><a href="../sl/" lang="sl" hreflang="sl"><span>Slovenščina</span></a></li><li><a href="../fi/" lang="fi" hreflang="fi"><span>Suomi</span></a></li><li><a href="../sv/" lang="sv" hreflang="sv"><span>Svenska</span></a></li><li><a href="../tr/" lang="tr" hreflang="tr"><span>Türkçe</span></a></li><li><a href="../el/" lang="el" hreflang="el"><span>Ελληνικά</span></a></li><li><a href="../bg/" lang="bg" hreflang="bg"><span>Български</span></a></li><li><a href="../ru/" lang="ru" hreflang="ru"><span>Русский</span></a></li><li><a href="../uk/" lang="uk" hreflang="uk"><span>Українська</span></a></li></ul></section>
+    </div></div>
+  </div>
+</dialog>
+<div class="opened" role="status" hidden><span><span class="hinge" aria-hidden="true"><i></i><i></i><b></b></span></span><p></p></div>
+<footer class="foot"><div class="wrap">
+  <ul><li><a href="#support">サポート</a></li><li><a href="#feedback">ご意見</a></li><li><a href="privacy.html">プライバシーポリシー</a></li><li><a class="tongue" data-languages href="#languages" aria-label="言語: 日本語"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c4.6 4.6 4.6 12.4 0 17M12 3.5c-4.6 4.6-4.6 12.4 0 17"/></svg><span>日本語</span></a></li></ul>
+  <p>Apple、iPhone、iPad、Mac、Apple Watch、Dynamic IslandおよびiCloudは、米国およびその他の国や地域で登録されたApple Inc.の商標です。App StoreはApple Inc.のサービスマークです。</p>
+  <p>© 2026 Fan Tian</p>
+</div></footer>
+<script>/* the tab of the address, before the page is painted */
+  (() => { const p = [...document.querySelectorAll('.panel')], on = p.find(x => x.id === location.hash.slice(1).split('/')[0]) ?? p[0]; on.classList.add('on'); document.documentElement.dataset.wall = on.dataset.is; document.documentElement.dataset.tab = on.id; })()</script>
+<script type="application/json" id="words">{"play":"再生","again":"もう一度再生","reached":"{count}、{award}","found":{"other":"{n}件の回答"},"what_mail":"ボタンを押すと、fayne.tien@gmail.com宛てに本文が入力された状態でメールAppが開きます。内容は上で入力したものだけで、お使いのメールAppから送信して初めて送られます。このページ自体は何も送信しません。Cookieもアクセス解析もありません。","what_post":"「送信」をタップすると、上で入力した内容と、このページの言語が{service}に送られ、そこからfayne.tien@gmail.comに届きます。それ以外は送られません。このページにはCookieもアクセス解析もありません。","send":"送信","sending":"送信中…","no_kind":"どれかを選んでください。読むときの参考にします。","no_message":"まだ何も入力されていません。ひとことで大丈夫です。","too_long":{"other":"{n}文字超えています。少し短くしてください。"},"no_email":"メールアドレスが途中のようです。name@example.comのような形式で入力してください。","kind":"種類","version":"Fold Count+のバージョン","system":"システムのバージョン","answer_to":"返信先","copied":"コピーしました。メールに貼り付けてください","not_copied":"コピーできませんでした","unfolded":{"other":"開きました。これで{n}回目。"},"folded":{"other":"閉じました。これで{n}回目。"},"pause":"一時停止"}</script>
+<script type="module" src="../js/main.js?v=6c16" onerror="document.documentElement.plain()"></script>
+</body>
+</html>

@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="cs" data-wall="sky">
+<head>
+  <!-- Written by site-source/make.py from index.html and text/cs.json: change those, not this page. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fold Count+: každé rozložení se počítá</title>
+  <meta name="description" content="Fold Count+ počítá každé rozložení i složení vašeho iPhonu Duo a skládá odznaky z papíru.">
+  <meta property="og:title" content="Fold Count+">
+  <meta property="og:description" content="Fold Count+ počítá každé rozložení i složení vašeho iPhonu Duo a skládá odznaky z papíru.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://faynetien.github.io/fold-count/2.0/art/share-en.jpg">
+  <meta name="theme-color" content="#D9EAF7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16243A" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://faynetien.github.io/fold-count/2.0/cs/">
+  <link rel="alternate" hreflang="x-default" href="https://faynetien.github.io/fold-count/2.0/">
+  <link rel="alternate" hreflang="en" href="https://faynetien.github.io/fold-count/2.0/">
+  <link rel="alternate" hreflang="ar" href="https://faynetien.github.io/fold-count/2.0/ar/">
+  <link rel="alternate" hreflang="bg" href="https://faynetien.github.io/fold-count/2.0/bg/">
+  <link rel="alternate" hreflang="ca" href="https://faynetien.github.io/fold-count/2.0/ca/">
+  <link rel="alternate" hreflang="cs" href="https://faynetien.github.io/fold-count/2.0/cs/">
+  <link rel="alternate" hreflang="da" href="https://faynetien.github.io/fold-count/2.0/da/">
+  <link rel="alternate" hreflang="de" href="https://faynetien.github.io/fold-count/2.0/de/">
+  <link rel="alternate" hreflang="el" href="https://faynetien.github.io/fold-count/2.0/el/">
+  <link rel="alternate" hreflang="es" href="https://faynetien.github.io/fold-count/2.0/es/">
+  <link rel="alternate" hreflang="et" href="https://faynetien.github.io/fold-count/2.0/et/">
+  <link rel="alternate" hreflang="fi" href="https://faynetien.github.io/fold-count/2.0/fi/">
+  <link rel="alternate" hreflang="fil" href="https://faynetien.github.io/fold-count/2.0/fil/">
+  <link rel="alternate" hreflang="fr" href="https://faynetien.github.io/fold-count/2.0/fr/">
+  <link rel="alternate" hreflang="he" href="https://faynetien.github.io/fold-count/2.0/he/">
+  <link rel="alternate" hreflang="hi" href="https://faynetien.github.io/fold-count/2.0/hi/">
+  <link rel="alternate" hreflang="hr" href="https://faynetien.github.io/fold-count/2.0/hr/">
+  <link rel="alternate" hreflang="hu" href="https://faynetien.github.io/fold-count/2.0/hu/">
+  <link rel="alternate" hreflang="id" href="https://faynetien.github.io/fold-count/2.0/id/">
+  <link rel="alternate" hreflang="is" href="https://faynetien.github.io/fold-count/2.0/is/">
+  <link rel="alternate" hreflang="it" href="https://faynetien.github.io/fold-count/2.0/it/">
+  <link rel="alternate" hreflang="ja" href="https://faynetien.github.io/fold-count/2.0/ja/">
+  <link rel="alternate" hreflang="ko" href="https://faynetien.github.io/fold-count/2.0/ko/">
+  <link rel="alternate" hreflang="lt" href="https://faynetien.github.io/fold-count/2.0/lt/">
+  <link rel="alternate" hreflang="lv" href="https://faynetien.github.io/fold-count/2.0/lv/">
+  <link rel="alternate" hreflang="ms" href="https://faynetien.github.io/fold-count/2.0/ms/">
+  <link rel="alternate" hreflang="nb" href="https://faynetien.github.io/fold-count/2.0/nb/">
+  <link rel="alternate" hreflang="nl" href="https://faynetien.github.io/fold-count/2.0/nl/">
+  <link rel="alternate" hreflang="pl" href="https://faynetien.github.io/fold-count/2.0/pl/">
+  <link rel="alternate" hreflang="pt-BR" href="https://faynetien.github.io/fold-count/2.0/pt-BR/">
+  <link rel="alternate" hreflang="pt-PT" href="https://faynetien.github.io/fold-count/2.0/pt-PT/">
+  <link rel="alternate" hreflang="ro" href="https://faynetien.github.io/fold-count/2.0/ro/">
+  <link rel="alternate" hreflang="ru" href="https://faynetien.github.io/fold-count/2.0/ru/">
+  <link rel="alternate" hreflang="sk" href="https://faynetien.github.io/fold-count/2.0/sk/">
+  <link rel="alternate" hreflang="sl" href="https://faynetien.github.io/fold-count/2.0/sl/">
+  <link rel="alternate" hreflang="sv" href="https://faynetien.github.io/fold-count/2.0/sv/">
+  <link rel="alternate" hreflang="th" href="https://faynetien.github.io/fold-count/2.0/th/">
+  <link rel="alternate" hreflang="tr" href="https://faynetien.github.io/fold-count/2.0/tr/">
+  <link rel="alternate" hreflang="uk" href="https://faynetien.github.io/fold-count/2.0/uk/">
+  <link rel="alternate" hreflang="vi" href="https://faynetien.github.io/fold-count/2.0/vi/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://faynetien.github.io/fold-count/2.0/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://faynetien.github.io/fold-count/2.0/zh-Hant/">
+  <script>/* before anything is fetched: which colors the awards wear here, Kasumi (art/) or Washi (art/washi/), as chosen earlier; and the first film */
+    (d => { let own = 'art/'; try { if (localStorage.awardPaper === 'original') { d.dataset.paper = 'original'; own = 'art/washi/'; } } catch { /* Kasumi */ }
+      document.head.append(Object.assign(document.createElement('link'), { rel: 'preload', as: 'fetch', crossOrigin: '', fetchPriority: 'high', href: '../' + own + 'rise/1-' + (matchMedia('(max-width: 699px)').matches ? 'small' : 'large') + '.mp4' }));
+      if (own === 'art/') return;
+      const turn = new MutationObserver(all => { for (const { addedNodes } of all) for (const e of addedNodes) if (e.matches?.('img, source') && !('own' in e.dataset)) for (const a of ['src', 'srcset']) if (e.hasAttribute(a)) { const was = e.getAttribute(a), is = was.replace(/art\/(?=(grid|rise)\/)/, own); if (is !== was) e.setAttribute(a, is); } });
+      turn.observe(d, { childList: true, subtree: true }); addEventListener('DOMContentLoaded', () => turn.disconnect()); })(document.documentElement)</script>
+  <link rel="stylesheet" href="../css/tokens.css?v=6c16">
+  <link rel="stylesheet" href="../css/site.css?v=6c16">
+  <script>/* before the first paint: may things move, and the hour of the day for the light. Should the scripts not come, everything is shown, one below the other */
+    (d => { d.classList.add('js'); d.late = setTimeout(d.plain = () => d.classList.remove('js', 'moves'), 9000); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('moves'); d.style.setProperty('--hour', Math.max(-1, Math.min(1, (new Date().getHours() - 12) / 6))); })(document.documentElement)</script>
+</head>
+<body class="home">
+<a class="skip" href="#main">Přejít k obsahu</a>
+<div class="room" aria-hidden="true"><div class="panes"><i></i></div><div class="twig far"><i></i></div><div class="twig near"><i></i></div></div>
+<header class="band">
+  <div class="band-in wrap">
+    <a class="brand" href="#overview"><img src="../art/icon.webp" width="512" height="512" alt=""><span>Fold Count+</span></a>
+    <nav class="tabs" aria-label="Hlavní navigace">
+      <a href="#overview" data-name="Přehled"><span>Přehled</span></a>
+      <a href="#awards" data-name="Odznaky"><span>Odznaky</span></a>
+      <a href="#features" data-name="Funkce"><span>Funkce</span></a>
+      <a href="#support" data-name="Podpora"><span>Podpora</span></a>
+      <a href="#feedback" data-name="Zpětná vazba"><span>Zpětná vazba</span></a>
+      <span class="hinge" aria-hidden="true"><i></i><i></i><b></b></span>
+    </nav>
+    <a class="tongue" data-languages href="#languages" aria-label="Jazyk: Čeština"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c4.6 4.6 4.6 12.4 0 17M12 3.5c-4.6 4.6-4.6 12.4 0 17"/></svg><span>Čeština</span></a>
+  </div>
+</header>
+<main id="main">
+
+  <section class="panel" id="overview" data-is="sky" data-title="Fold Count+: každé rozložení se počítá">
+    <div class="rise" id="rise">
+      <div class="rise-in">
+        <div class="rise-grid wrap">
+          <div class="say"><h1 class="title">Každé rozložení se počítá</h1>
+            <div class="words"><p class="lead">Fold Count+ počítá každé otevření a zavření vašeho iPhonu Duo. <span class="also">Když nějaké číslo stojí za zapamatování, list papíru se sám poskládá do odznaku.</span></p>
+              <p class="links"><a class="button" href="https://apps.apple.com/app/id6838592084">Zobrazit v App Store</a></p></div>
+          </div>
+          <div class="spot"><div class="paper"><canvas class="reel" width="1360" height="1360" aria-hidden="true"></canvas><div class="now"><picture><source media="(max-width: 699px)" srcset="../art/rise/1000-small.webp"><img src="../art/rise/1000-large.webp" width="893" height="893" draggable="false" alt="Tisící jeřáb, papírový odznak za tisíc složení a rozložení" class="on"></picture></div></div></div>
+          <div class="tally"><output aria-live="off">1 000</output><p class="unit"><span>složení a rozložení</span><span class="names"><span>První lístek</span><span>Lodička</span><span>Větrník</span><span>Rozkvetlý kosatec</span><span class="on">Tisící jeřáb<small>Tisící ohyb a čas něco si přát.</small></span></span></p></div>
+          <div class="track">
+            <button class="again" type="button" data-does="pause" aria-label="Pozastavit"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p-pause" d="M9 6v12M15 6v12"/><path class="p-play" d="m9 6 9 6-9 6z"/><path class="p-again" d="M5 12a7 7 0 1 0 2.2-5.1M7 3v4h4"/></svg><span>Pozastavit</span></button>
+            <button class="mark got" type="button" disabled aria-label="První lístek" style="--at:.25"><span class="pic"><picture><source media="(max-width: 699px)" srcset="../art/rise/1-small.webp"><img src="../art/rise/1-large.webp" width="893" height="893" draggable="false" alt=""></picture></span></button>
+            <button class="mark got" type="button" disabled aria-label="Lodička" style="--at:.4375"><span class="pic"><picture><source media="(max-width: 699px)" srcset="../art/rise/10-small.webp"><img src="../art/rise/10-large.webp" fetchpriority="low" width="893" height="893" draggable="false" alt=""></picture></span></button>
+            <button class="mark got" type="button" disabled aria-label="Větrník" style="--at:.625"><span class="pic"><picture><source media="(max-width: 699px)" srcset="../art/rise/50-small.webp"><img src="../art/rise/50-large.webp" fetchpriority="low" width="893" height="893" draggable="false" alt=""></picture></span></button>
+            <button class="mark got" type="button" disabled aria-label="Rozkvetlý kosatec" style="--at:.8125"><span class="pic"><picture><source media="(max-width: 699px)" srcset="../art/rise/100-small.webp"><img src="../art/rise/100-large.webp" fetchpriority="low" width="893" height="893" draggable="false" alt=""></picture></span></button>
+            <button class="mark got" type="button" disabled aria-label="Tisící jeřáb" style="--at:1"><span class="pic"><picture><source media="(max-width: 699px)" srcset="../art/rise/1000-small.webp"><img src="../art/rise/1000-large.webp" fetchpriority="low" width="893" height="893" draggable="false" alt=""></picture></span></button>
+            <input type="range" min="0" max="1000" value="1000" aria-label="Složení a rozložení: tažením skládejte papír"></div>
+        </div>
+      </div>
+      <script>/* before the first paint: nothing is folded yet. Not with Save-Data, nor a second time in a visit; should the script not come, the crane is simply there */
+        (r => { if (!document.documentElement.classList.contains('moves') || navigator.connection?.saveData) return;
+          try { if (sessionStorage.risen && performance.getEntriesByType('navigation')[0]?.type !== 'reload') return; } catch { /* it plays */ }
+          const n = r.querySelector('output'), line = r.querySelector('input'), on = r.querySelectorAll('.on'), got = r.querySelectorAll('.got'); r.classList.add('live'); r.style.setProperty('--p', 0); n.textContent = '0'; line.value = 0; on.forEach(e => e.classList.remove('on')); got.forEach(e => e.classList.remove('got'));
+          window.riseWait = setTimeout(() => { r.classList.remove('live'); r.style.removeProperty('--p'); n.textContent = '1 000'; line.value = 1000; on.forEach(e => e.classList.add('on')); got.forEach(e => e.classList.add('got')); }, 6000); })(document.getElementById('rise'))</script>
+    </div>
+    <figure class="device"><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/dashboard-inner-cs-night.webp"><img src="../art/screens/dashboard-inner-cs-day.webp" width="1600" height="1162" loading="lazy" fetchpriority="low" alt="Fold Count+ na vnitřním displeji iPhonu Duo: vlevo dnešní počet a historie, vpravo odznaky a úhly"></picture>
+      <figcaption><h2>Vytvořeno pro iPhone Duo</h2></figcaption></figure>
+    <div class="new">
+      <div class="wrap"><h2>Nové stránky ve verzi 2.0</h2></div>
+      <ul class="leaflet" style="--long:10" tabindex="0" aria-label="Co je nového ve verzi 2.0">
+        <li style="--n:0"><img loading="lazy" src="../art/grid/unfolds.1000.webp" width="330" height="330" alt=""><h3>Odznaky</h3><p>Každý se sám poskládá z rovného listu, když ho získáte. Zdarma pro všechny.</p></li>
+        <li style="--n:1"><img loading="lazy" src="../art/grid/ltd.2027.midautumn.webp" width="330" height="330" alt=""><h3>Limitované odznaky</h3><p>Dny z celého světa, od lunárního nového roku po Halloween.</p></li>
+        <li style="--n:2"><img loading="lazy" src="../art/grid/month.webp" width="330" height="330" alt=""><h3>Měsíční výzva</h3><p>Každý měsíc nová, nastavená podle toho, jak telefon v poslední době používáte.</p></li>
+        <li style="--n:3"><img loading="lazy" src="../art/grid/goal.500.webp" width="330" height="330" alt=""><h3>Denní cíl</h3><p>Jen když chcete – s odznakem na každé úrovni od 100% do 500%.</p></li>
+        <li style="--n:4"><img loading="lazy" src="../art/grid/early.10.webp" width="330" height="330" alt=""><h3>Návyky</h3><p>Ve kterých hodinách týdne ho rozkládáte nejčastěji a jak dlouho u něj zůstáváte.</p></li>
+        <li style="--n:5"><img loading="lazy" src="../art/grid/ltd.2027.friendship.webp" width="330" height="330" alt=""><h3>Karty shrnutí</h3><p>Týden nebo měsíc v jednom obrázku, na schování i sdílení.</p></li>
+      </ul>
+    </div>
+    <div class="two wrap">
+      <div><h3>Počítá sám</h3><p>Jednou si v aplikaci Zkratky nastavte dvě automatizace. Od té chvíle se počítá každé rozložení, i když aplikace není otevřená a i po restartu. Fold Count+ vás provede krok za krokem.</p><p class="links"><a href="#support">Jak to nastavit</a></p></div>
+      <div><h3>Vidíte to jen vy</h3><p>Žádný účet, žádné reklamy, žádný sběr dat. Vaše počty a odznaky zůstávají ve vašich zařízeních a ve vašem vlastním iCloudu.</p><p class="links"><a href="privacy.html">Zásady ochrany osobních údajů</a></p></div>
+      <div><h3>Zdarma, a je tu i Pro</h3><p>Bezplatná verze počítá, dokud aplikace běží, a obsahuje všechny odznaky. Fold Count+ Pro ukládá každý počet, synchronizuje přes iCloud a odemyká všechny widgety – jako měsíční předplatné, nebo jednorázový nákup tarifu „Navždy“.</p></div>
+      <div><h3>Potřebuje iPhone Duo</h3><p>Počítání vyžaduje iPhone Duo se systémem iOS 27.1 nebo novějším; automatické počítání vyžaduje iOS 27.2 nebo novější.</p><p class="links"><a href="https://apps.apple.com/app/id6838592084">Zobrazit v App Store</a></p></div>
+    </div>
+  </section>
+
+  <section class="panel" id="awards" data-is="blossom" data-title="Odznaky · Fold Count+">
+    <div class="panel-in wrap">
+      <div class="head"><h2>Odznaky, které se samy poskládají</h2>
+        <p class="lead"><span data-awards="Celkem odznaků: #. ">Celkem odznaků: 105. </span>Klepněte na odznak a sledujte, jak se poskládá z rovného listu, pak ho prstem otočte a podívejte se na zadní stranu. Jsou zdarma pro všechny.</p>
+        <div class="papers"><div class="paper-choice paper-switch" role="radiogroup" aria-label="Téma odznaků"><label><input type="radio" name="paper-tab" value="bokashi" checked><img data-own loading="lazy" src="../art/grid/unfolds.1000.webp" width="330" height="330" alt=""><span>Kasumi</span></label><label><input type="radio" name="paper-tab" value="original"><img data-own loading="lazy" src="../art/washi/grid/unfolds.1000.webp" width="330" height="330" alt=""><span>Washi</span></label></div><p class="soft">Tady si můžete prohlédnout dvě barevné sady. V aplikaci je téma Washi součástí Pro.</p></div></div>
+      <div class="chips" role="group" aria-label="Zobrazit jeden druh"><button type="button" value="" aria-pressed="true">Vše</button><button type="button" value="special" aria-pressed="false">Speciální</button><button type="button" value="unfolds" aria-pressed="false">Složení a rozložení</button><button type="button" value="hours" aria-pressed="false">Čas na vnitřním displeji</button><button type="button" value="streak" aria-pressed="false">Dny v řadě</button><button type="button" value="day" aria-pressed="false">Za jeden den</button><button type="button" value="session" aria-pressed="false">Na jeden zátah</button><button type="button" value="semifold" aria-pressed="false">Polosložení</button><button type="button" value="angles" aria-pressed="false">Úhly</button><button type="button" value="habits" aria-pressed="false">Návyky</button><button type="button" value="goal" aria-pressed="false">Denní cíl</button><button type="button" value="limited" aria-pressed="false">Limitované odznaky</button></div>
+      <section class="family" data-family="special" aria-labelledby="family-special">
+        <div class="family-head"><h3 id="family-special">Speciální</h3><p>První dostanete s aplikací. Během následujícího roku ten malý na něm roste s vámi.</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/welcome.first" data-name="Ode dneška" data-line="Ode dneška vám dělá společnost, každý den a každou chvíli s vaším Duo." data-more="Otevřete Fold Count+." data-kind="Speciální"><img loading="lazy" src="../art/grid/welcome.first.webp" width="330" height="330" alt=""><b>Ode dneška</b></a></li>
+          <li><a href="#awards/welcome.half" data-name="Ty ale rosteš" data-line="Půl roku spolu a ten drobeček tak rychle vyrostl." data-more="Šest měsíců od prvního stažení Fold Count+." data-kind="Speciální"><img loading="lazy" src="../art/grid/welcome.half.webp" width="330" height="330" alt=""><b>Ty ale rosteš</b></a></li>
+          <li><a href="#awards/welcome.1y" data-name="Už je velký" data-line="Celý rok bok po boku, a už je z něj velký." data-more="Rok od prvního stažení Fold Count+." data-kind="Speciální"><img loading="lazy" src="../art/grid/welcome.1y.webp" width="330" height="330" alt=""><b>Už je velký</b></a></li>
+          <li><a href="#awards/welcome.2y" data-name="Pořád tady" data-line="Po dvou letech pořád tady, na tom samém kopečku." data-more="Dva roky od prvního stažení Fold Count+." data-kind="Speciální"><img loading="lazy" src="../art/grid/welcome.2y.webp" width="330" height="330" alt=""><b>Pořád tady</b></a></li>
+          <li><a href="#awards/welcome.3y" data-name="Na obvyklém místě" data-line="Už tři roky, a pořád vzhlíží z obvyklého místa." data-more="Tři roky od prvního stažení Fold Count+." data-kind="Speciální"><img loading="lazy" src="../art/grid/welcome.3y.webp" width="330" height="330" alt=""><b>Na obvyklém místě</b></a></li>
+        </ul>
+      </section>
+      <section class="family" data-family="unfolds" aria-labelledby="family-unfolds">
+        <div class="family-head"><h3 id="family-unfolds">Složení a rozložení</h3><p>O jeden záhyb víc při každém otevření i zavření.</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/unfolds.1" data-name="První lístek" data-line="První ohyb a tady všechno začíná." data-more="" data-kind="Složení a rozložení"><img loading="lazy" src="../art/grid/unfolds.1.webp" width="330" height="330" alt=""><b>První lístek</b></a></li>
+          <li><a href="#awards/unfolds.10" data-name="Lodička" data-line="Deset složení a rozložení a lodička odrazila od břehu." data-more="" data-kind="Složení a rozložení"><img loading="lazy" src="../art/grid/unfolds.10.webp" width="330" height="330" alt=""><b>Lodička</b></a></li>
+          <li><a href="#awards/unfolds.50" data-name="Větrník" data-line="Padesátkrát a začal se točit." data-more="" data-kind="Složení a rozložení"><img loading="lazy" src="../art/grid/unfolds.50.webp" width="330" height="330" alt=""><b>Větrník</b></a></li>
+          <li><a href="#awards/unfolds.100" data-name="Rozkvetlý kosatec" data-line="Stokrát a rozkvetl první květ." data-more="" data-kind="Složení a rozložení"><img loading="lazy" src="../art/grid/unfolds.100.webp" width="330" height="330" alt=""><b>Rozkvetlý kosatec</b></a></li>
+          <li><a href="#awards/unfolds.250" data-name="Papírový motýl" data-line="Otevíráním a zavíráním létá." data-more="" data-kind="Složení a rozložení"><img loading="lazy" src="../art/grid/unfolds.250.webp" width="330" height="330" alt=""><b>Papírový motýl</b></a></li>
+          <li><a href="#awards/unfolds.500" data-name="Kapr proti proudu" data-line="Pětsetkrát, pokaždé proti proudu." data-more="" data-kind="Složení a rozložení"><img loading="lazy" src="../art/grid/unfolds.500.webp" width="330" height="330" alt=""><b>Kapr proti proudu</b></a></li>
+          <li><a href="#awards/unfolds.1000" data-name="Tisící jeřáb" data-line="Tisící ohyb a čas něco si přát." data-more="" data-kind="Složení a rozložení"><img loading="lazy" src="../art/grid/unfolds.1000.webp" width="330" height="330" alt=""><b>Tisící jeřáb</b></a></li>
+          <li><a href="#awards/unfolds.2500" data-name="Vážka" data-line="Říká se, že vážka létá jen dopředu." data-more="" data-kind="Složení a rozložení"><img loading="lazy" src="../art/grid/unfolds.2500.webp" width="330" height="330" alt=""><b>Vážka</b></a></li>
+          <li><a href="#awards/unfolds.5000" data-name="Liška se ohlíží" data-line="Pět tisíckrát a ohlédla se po vás." data-more="" data-kind="Složení a rozložení"><img loading="lazy" src="../art/grid/unfolds.5000.webp" width="330" height="330" alt=""><b>Liška se ohlíží</b></a></li>
+          <li><a href="#awards/unfolds.10000" data-name="Trpělivá želva" data-line="Deset tisíc, krůček po krůčku." data-more="" data-kind="Složení a rozložení"><img loading="lazy" src="../art/grid/unfolds.10000.webp" width="330" height="330" alt=""><b>Trpělivá želva</b></a></li>
+          <li><a href="#awards/unfolds.25000" data-name="Rozkvétající lotos" data-line="Dvacet pět tisíckrát, vrstvu po vrstvě." data-more="" data-kind="Složení a rozložení"><img loading="lazy" src="../art/grid/unfolds.25000.webp" width="330" height="330" alt=""><b>Rozkvétající lotos</b></a></li>
+          <li><a href="#awards/unfolds.50000" data-name="Vracející se vlaštovky" data-line="Padesát tisíckrát do světa a zase domů." data-more="" data-kind="Složení a rozložení"><img loading="lazy" src="../art/grid/unfolds.50000.webp" width="330" height="330" alt=""><b>Vracející se vlaštovky</b></a></li>
+          <li><a href="#awards/unfolds.100000" data-name="Fénix z papíru" data-line="Sto tisíc složení a rozložení v tomto páru křídel." data-more="" data-kind="Složení a rozložení"><img loading="lazy" src="../art/grid/unfolds.100000.webp" width="330" height="330" alt=""><b>Fénix z papíru</b></a></li>
+        </ul>
+      </section>
+      <section class="family" data-family="hours" aria-labelledby="family-hours">
+        <div class="family-head"><h3 id="family-hours">Čas na vnitřním displeji</h3><p>Čas na vnitřním displeji, sečtený dohromady.</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/hours.1" data-name="Jedna svíčka" data-line="První hodina při svíčce." data-more="" data-kind="Čas na vnitřním displeji"><img loading="lazy" src="../art/grid/hours.1.webp" width="330" height="330" alt=""><b>Jedna svíčka</b></a></li>
+          <li><a href="#awards/hours.5" data-name="Pohodlně v křesle" data-line="Pět hodin a místo k sezení se našlo." data-more="" data-kind="Čas na vnitřním displeji"><img loading="lazy" src="../art/grid/hours.5.webp" width="330" height="330" alt=""><b>Pohodlně v křesle</b></a></li>
+          <li><a href="#awards/hours.10" data-name="Známé světlo" data-line="Deset hodin a na vnitřním displeji jste jako doma." data-more="" data-kind="Čas na vnitřním displeji"><img loading="lazy" src="../art/grid/hours.10.webp" width="330" height="330" alt=""><b>Známé světlo</b></a></li>
+          <li><a href="#awards/hours.24" data-name="Celý den" data-line="Dohromady jeden den a jedna noc." data-more="" data-kind="Čas na vnitřním displeji"><img loading="lazy" src="../art/grid/hours.24.webp" width="330" height="330" alt=""><b>Celý den</b></a></li>
+          <li><a href="#awards/hours.50" data-name="Dva dny a kousek" data-line="Dva dny, dvě noci a ještě dvě hodiny." data-more="" data-kind="Čas na vnitřním displeji"><img loading="lazy" src="../art/grid/hours.50.webp" width="330" height="330" alt=""><b>Dva dny a kousek</b></a></li>
+          <li><a href="#awards/hours.100" data-name="Papírový lampion" data-line="Sto hodin a pro ně rozsvícený lampion." data-more="" data-kind="Čas na vnitřním displeji"><img loading="lazy" src="../art/grid/hours.100.webp" width="330" height="330" alt=""><b>Papírový lampion</b></a></li>
+          <li><a href="#awards/hours.250" data-name="Pod deštníkem" data-line="250 hodin, to by se přečkal nejeden déšť." data-more="" data-kind="Čas na vnitřním displeji"><img loading="lazy" src="../art/grid/hours.250.webp" width="330" height="330" alt=""><b>Pod deštníkem</b></a></li>
+          <li><a href="#awards/hours.500" data-name="Dvacet dní a nocí" data-line="Hodina za hodinou: něco přes dvacet dní a nocí." data-more="" data-kind="Čas na vnitřním displeji"><img loading="lazy" src="../art/grid/hours.500.webp" width="330" height="330" alt=""><b>Dvacet dní a nocí</b></a></li>
+          <li><a href="#awards/hours.1000" data-name="Úplněk" data-line="Tisíc hodin a měsíc je v úplňku." data-more="" data-kind="Čas na vnitřním displeji"><img loading="lazy" src="../art/grid/hours.1000.webp" width="330" height="330" alt=""><b>Úplněk</b></a></li>
+          <li><a href="#awards/hours.2500" data-name="Víc než roční období" data-line="Sto čtyři dní a nocí, déle než jedno roční období." data-more="" data-kind="Čas na vnitřním displeji"><img loading="lazy" src="../art/grid/hours.2500.webp" width="330" height="330" alt=""><b>Víc než roční období</b></a></li>
+          <li><a href="#awards/hours.5000" data-name="Přes půl roku" data-line="Dvě stě osm dní a nocí po obou stranách jednoho ohybu." data-more="" data-kind="Čas na vnitřním displeji"><img loading="lazy" src="../art/grid/hours.5000.webp" width="330" height="330" alt=""><b>Přes půl roku</b></a></li>
+          <li><a href="#awards/hours.10000" data-name="Zlatý vějíř" data-line="Deset tisíc hodin, rozevřených naplno." data-more="" data-kind="Čas na vnitřním displeji"><img loading="lazy" src="../art/grid/hours.10000.webp" width="330" height="330" alt=""><b>Zlatý vějíř</b></a></li>
+        </ul>
+      </section>
+      <section class="family" data-family="streak" aria-labelledby="family-streak">
+        <div class="family-head"><h3 id="family-streak">Dny v řadě</h3><p>Den za dnem, bez přestávky.</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/streak.3" data-name="Nový výhonek" data-line="Třetí den a něco už klíčí." data-more="" data-kind="Dny v řadě"><img loading="lazy" src="../art/grid/streak.3.webp" width="330" height="330" alt=""><b>Nový výhonek</b></a></li>
+          <li><a href="#awards/streak.7" data-name="Sedmý den" data-line="Sedm dní a ani jeden vynechaný." data-more="" data-kind="Dny v řadě"><img loading="lazy" src="../art/grid/streak.7.webp" width="330" height="330" alt=""><b>Sedmý den</b></a></li>
+          <li><a href="#awards/streak.14" data-name="Dva týdny v řadě" data-line="Dva týdny a setkání každý den." data-more="" data-kind="Dny v řadě"><img loading="lazy" src="../art/grid/streak.14.webp" width="330" height="330" alt=""><b>Dva týdny v řadě</b></a></li>
+          <li><a href="#awards/streak.30" data-name="Vysoký bambus" data-line="Třicet dní, pokaždé o jeden článek výš." data-more="" data-kind="Dny v řadě"><img loading="lazy" src="../art/grid/streak.30.webp" width="330" height="330" alt=""><b>Vysoký bambus</b></a></li>
+          <li><a href="#awards/streak.60" data-name="Šedesát v řadě" data-line="Šedesát dní, každý jako ten předchozí." data-more="" data-kind="Dny v řadě"><img loading="lazy" src="../art/grid/streak.60.webp" width="330" height="330" alt=""><b>Šedesát v řadě</b></a></li>
+          <li><a href="#awards/streak.100" data-name="Stodenní javor" data-line="Sto dní a list zčervenal." data-more="" data-kind="Dny v řadě"><img loading="lazy" src="../art/grid/streak.100.webp" width="330" height="330" alt=""><b>Stodenní javor</b></a></li>
+          <li><a href="#awards/streak.200" data-name="Dvě stě dní" data-line="Dvě stě dní bez mezery." data-more="" data-kind="Dny v řadě"><img loading="lazy" src="../art/grid/streak.200.webp" width="330" height="330" alt=""><b>Dvě stě dní</b></a></li>
+          <li><a href="#awards/streak.365" data-name="Stálezelená borovice" data-line="Celý rok, den za dnem." data-more="" data-kind="Dny v řadě"><img loading="lazy" src="../art/grid/streak.365.webp" width="330" height="330" alt=""><b>Stálezelená borovice</b></a></li>
+        </ul>
+      </section>
+      <section class="family" data-family="day" aria-labelledby="family-day">
+        <div class="family-head"><h3 id="family-day">Za jeden den</h3><p>Složení a rozložení během jednoho dne.</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/day.50" data-name="Květ na jeden den" data-line="Kvetl jediný den a mezitím padesát složení a rozložení." data-more="" data-kind="Za jeden den"><img loading="lazy" src="../art/grid/day.50.webp" width="330" height="330" alt=""><b>Květ na jeden den</b></a></li>
+          <li><a href="#awards/day.100" data-name="Stovka do večera" data-line="Rušný den, pro vás i pro telefon." data-more="" data-kind="Za jeden den"><img loading="lazy" src="../art/grid/day.100.webp" width="330" height="330" alt=""><b>Stovka do večera</b></a></li>
+          <li><a href="#awards/day.200" data-name="Nejde odložit" data-line="Dvě stě razy a z ruky skoro nezmizel." data-more="" data-kind="Za jeden den"><img loading="lazy" src="../art/grid/day.200.webp" width="330" height="330" alt=""><b>Nejde odložit</b></a></li>
+          <li><a href="#awards/day.300" data-name="Třikrát sto" data-line="Třikrát sto a pant si dnešek zapamatuje." data-more="" data-kind="Za jeden den"><img loading="lazy" src="../art/grid/day.300.webp" width="330" height="330" alt=""><b>Třikrát sto</b></a></li>
+        </ul>
+      </section>
+      <section class="family" data-family="session" aria-labelledby="family-session">
+        <div class="family-head"><h3 id="family-session">Na jeden zátah</h3><p>Jednou rozložený, a zůstane tak chvíli.</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/session.1h" data-name="Hodina v kuse" data-line="Hodina bez jediného složení." data-more="" data-kind="Na jeden zátah"><img loading="lazy" src="../art/grid/session.1h.webp" width="330" height="330" alt=""><b>Hodina v kuse</b></a></li>
+          <li><a href="#awards/session.2h" data-name="Celovečerní film" data-line="Dvě hodiny, akorát na film." data-more="" data-kind="Na jeden zátah"><img loading="lazy" src="../art/grid/session.2h.webp" width="330" height="330" alt=""><b>Celovečerní film</b></a></li>
+          <li><a href="#awards/session.4h" data-name="Celé odpoledne" data-line="A odpoledne bylo pryč." data-more="" data-kind="Na jeden zátah"><img loading="lazy" src="../art/grid/session.4h.webp" width="330" height="330" alt=""><b>Celé odpoledne</b></a></li>
+        </ul>
+      </section>
+      <section class="family" data-family="semifold" aria-labelledby="family-semifold">
+        <div class="family-head"><h3 id="family-semifold">Polosložení</h3><p>Zastavení v půli cesty, ani otevřený, ani zavřený.</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/semifold.10" data-name="Napůl cesty" data-line="Desetkrát zastávka v půli." data-more="" data-kind="Polosložení"><img loading="lazy" src="../art/grid/semifold.10.webp" width="330" height="330" alt=""><b>Napůl cesty</b></a></li>
+          <li><a href="#awards/semifold.100" data-name="Tak akorát" data-line="Stokrát ani otevřený, ani zavřený." data-more="" data-kind="Polosložení"><img loading="lazy" src="../art/grid/semifold.100.webp" width="330" height="330" alt=""><b>Tak akorát</b></a></li>
+          <li><a href="#awards/semifold.1000" data-name="Uprostřed obrazu" data-line="Tisíckrát někde mezi a střed už nemá tajemství." data-more="" data-kind="Polosložení"><img loading="lazy" src="../art/grid/semifold.1000.webp" width="330" height="330" alt=""><b>Uprostřed obrazu</b></a></li>
+        </ul>
+      </section>
+      <section class="family" data-family="angles" aria-labelledby="family-angles">
+        <div class="family-head"><h3 id="family-angles">Úhly</h3><p>Kde se kloub zastaví.</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/angles.all" data-name="Úhloměr" data-line="Od 30° do 170°, zastávka na každé příčce." data-more="" data-kind="Úhly"><img loading="lazy" src="../art/grid/angles.all.webp" width="330" height="330" alt=""><b>Úhloměr</b></a></li>
+          <li><a href="#awards/angle.90" data-name="Pravý úhel" data-line="Devadesát stupňů, ani víc, ani míň." data-more="" data-kind="Úhly"><img loading="lazy" src="../art/grid/angle.90.webp" width="330" height="330" alt=""><b>Pravý úhel</b></a></li>
+        </ul>
+      </section>
+      <section class="family" data-family="habits" aria-labelledby="family-habits">
+        <div class="family-head"><h3 id="family-habits">Návyky</h3><p>Časná rána, pozdní noci a krátká nahlédnutí.</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/early.10" data-name="Ranní ptáče" data-line="Deset rán, kdy bylo na ulicích ještě ticho." data-more="" data-kind="Návyky"><img loading="lazy" src="../art/grid/early.10.webp" width="330" height="330" alt=""><b>Ranní ptáče</b></a></li>
+          <li><a href="#awards/early.50" data-name="Dřív než budík" data-line="Padesát rán a budík ještě nezvonil." data-more="" data-kind="Návyky"><img loading="lazy" src="../art/grid/early.50.webp" width="330" height="330" alt=""><b>Dřív než budík</b></a></li>
+          <li><a href="#awards/night.10" data-name="Noční sova" data-line="Deset probdělých nocí a ona taky nespala." data-more="" data-kind="Návyky"><img loading="lazy" src="../art/grid/night.10.webp" width="330" height="330" alt=""><b>Noční sova</b></a></li>
+          <li><a href="#awards/night.50" data-name="Hluboká noc" data-line="Padesát nocí, kdy všichni ostatní spali." data-more="" data-kind="Návyky"><img loading="lazy" src="../art/grid/night.50.webp" width="330" height="330" alt=""><b>Hluboká noc</b></a></li>
+          <li><a href="#awards/glance.100" data-name="Jen mrknout" data-line="Stokrát stačil jediný pohled." data-more="" data-kind="Návyky"><img loading="lazy" src="../art/grid/glance.100.webp" width="330" height="330" alt=""><b>Jen mrknout</b></a></li>
+          <li><a href="#awards/glance.1000" data-name="Mžikem pryč" data-line="Tisíckrát sem a hned zase pryč." data-more="" data-kind="Návyky"><img loading="lazy" src="../art/grid/glance.1000.webp" width="330" height="330" alt=""><b>Mžikem pryč</b></a></li>
+          <li><a href="#awards/deep.10" data-name="Hluboký ponor" data-line="Deset ponorů, každý na hodinu nebo déle." data-more="" data-kind="Návyky"><img loading="lazy" src="../art/grid/deep.10.webp" width="330" height="330" alt=""><b>Hluboký ponor</b></a></li>
+          <li><a href="#awards/deep.100" data-name="Ještě hlouběji" data-line="Stokrát a hladina je vysoko nad hlavou." data-more="" data-kind="Návyky"><img loading="lazy" src="../art/grid/deep.100.webp" width="330" height="330" alt=""><b>Ještě hlouběji</b></a></li>
+        </ul>
+      </section>
+      <section class="family" data-family="goal" aria-labelledby="family-goal">
+        <div class="family-head"><h3 id="family-goal">Denní cíl</h3><p>Cíl si určíte vy. Krabičky se vrší.</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/goal.100" data-name="Plná krabička" data-line="Dnešní cíl zaplní jednu krabičku po okraj." data-more="" data-kind="Denní cíl"><img loading="lazy" src="../art/grid/goal.100.webp" width="330" height="330" alt=""><b>Plná krabička</b></a></li>
+          <li><a href="#awards/goal.200" data-name="Ještě jedna navrch" data-line="Dvojnásobek cíle a dvě krabičky na sobě." data-more="" data-kind="Denní cíl"><img loading="lazy" src="../art/grid/goal.200.webp" width="330" height="330" alt=""><b>Ještě jedna navrch</b></a></li>
+          <li><a href="#awards/goal.300" data-name="Do třetího patra" data-line="Trojnásobek cíle a třetí krabička sedí pevně." data-more="" data-kind="Denní cíl"><img loading="lazy" src="../art/grid/goal.300.webp" width="330" height="330" alt=""><b>Do třetího patra</b></a></li>
+          <li><a href="#awards/goal.400" data-name="Čtyři a ani se nehne" data-line="Čtyřnásobek cíle a nic se neviklá." data-more="" data-kind="Denní cíl"><img loading="lazy" src="../art/grid/goal.400.webp" width="330" height="330" alt=""><b>Čtyři a ani se nehne</b></a></li>
+          <li><a href="#awards/goal.500" data-name="Zlatá navrch" data-line="Pětinásobek cíle a navrchu zlatá krabička." data-more="" data-kind="Denní cíl"><img loading="lazy" src="../art/grid/goal.500.webp" width="330" height="330" alt=""><b>Zlatá navrch</b></a></li>
+        </ul>
+      </section>
+      <section class="family" data-family="limited" aria-labelledby="family-limited">
+        <div class="family-head"><h3 id="family-limited">Limitované odznaky</h3><p>Dny z celého světa, každý s vlastním odznakem. Aplikace vám týden předem řekne, jak ho získat. Které můžete získat, záleží na oblasti vašeho účtu App Store.</p></div>
+        <ul class="shelf">
+          <li><a href="#awards/ltd.2027.lunareve" data-name="Bdění do nového roku" data-line="Předvečer lunárního nového roku" data-more="5.–6. 2. 2027 · Jižní Korea: 6.–7. 2." data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.lunareve.webp" width="330" height="330" alt=""><b>Bdění do nového roku</b><span>Předvečer lunárního nového roku<br>5.–6. 2. 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.spring7" data-name="Jaro Kozy" data-line="Lunární nový rok" data-more="6.–12. 2. 2027 · Jižní Korea: 7.–13. 2." data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.spring7.webp" width="330" height="330" alt=""><b>Jaro Kozy</b><span>Lunární nový rok<br>6.–12. 2. 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.kenkoku" data-name="Slivoň v únoru" data-line="Den založení státu (Japonsko)" data-more="11. února 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.kenkoku.webp" width="330" height="330" alt=""><b>Slivoň v únoru</b><span>Den založení státu (Japonsko)<br>11. února 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.valentine" data-name="Do páru" data-line="14. února" data-more="14. února 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.valentine.webp" width="330" height="330" alt=""><b>Do páru</b><span>14. února<br>14. února 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.lantern" data-name="Hádanky na lampionu" data-line="Svátek lampionů" data-more="20. února 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.lantern.webp" width="330" height="330" alt=""><b>Hádanky na lampionu</b><span>Svátek lampionů<br>20. února 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.motherlang" data-name="Mateřský jazyk" data-line="Mezinárodní den mateřského jazyka" data-more="21. února 2027 · Nenabízí se: Bangladéš" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.motherlang.webp" width="330" height="330" alt=""><b>Mateřský jazyk</b><span>Mezinárodní den mateřského jazyka<br>21. února 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.womensday" data-name="Větvička mimózy" data-line="Mezinárodní den žen" data-more="8. března 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.womensday.webp" width="330" height="330" alt=""><b>Větvička mimózy</b><span>Mezinárodní den žen<br>8. března 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.pi" data-name="Rytmus čísla π" data-line="Den čísla π" data-more="14. března 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.pi.webp" width="330" height="330" alt=""><b>Rytmus čísla π</b><span>Den čísla π<br>14. března 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.stpatrick" data-name="Čtyři šťastné čtvrthodiny" data-line="Den svatého Patrika" data-more="17. března 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.stpatrick.webp" width="330" height="330" alt=""><b>Čtyři šťastné čtvrthodiny</b><span>Den svatého Patrika<br>17. března 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.hanami" data-name="Dny pod sakurami" data-line="Období sakur (Japonsko)" data-more="25. 3. – 7. 4. 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.hanami.webp" width="330" height="330" alt=""><b>Dny pod sakurami</b><span>Období sakur (Japonsko)<br>25. 3. – 7. 4. 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.easter" data-name="Skryté hodiny" data-line="Velikonoce" data-more="28. března 2027 · Řecko, Kypr, Rumunsko a Bulharsko: 2. května" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.easter.webp" width="330" height="330" alt=""><b>Skryté hodiny</b><span>Velikonoce<br>28. března 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.spaceflight" data-name="Jeden oblet" data-line="Den kosmických letů člověka" data-more="12. dubna 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.spaceflight.webp" width="330" height="330" alt=""><b>Jeden oblet</b><span>Den kosmických letů člověka<br>12. dubna 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.earthday" data-name="Polovina obvyklého" data-line="Den Země" data-more="22. dubna 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.earthday.webp" width="330" height="330" alt=""><b>Polovina obvyklého</b><span>Den Země<br>22. dubna 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.bookday" data-name="Od záložky" data-line="Světový den knihy a autorských práv" data-more="23. dubna 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.bookday.webp" width="330" height="330" alt=""><b>Od záložky</b><span>Světový den knihy a autorských práv<br>23. dubna 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.childrensday" data-name="Kuk a je tu" data-line="Den dětí (Japonsko a Jižní Korea)" data-more="5. května 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.childrensday.webp" width="330" height="330" alt=""><b>Kuk a je tu</b><span>Den dětí (Japonsko a Jižní Korea)<br>5. května 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.europeday" data-name="Dvanáctka na ciferníku" data-line="Den Evropy" data-more="9. května 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.europeday.webp" width="330" height="330" alt=""><b>Dvanáctka na ciferníku</b><span>Den Evropy<br>9. května 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.520" data-name="Pět dvacet" data-line="20. května" data-more="20. května 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.520.webp" width="330" height="330" alt=""><b>Pět dvacet</b><span>20. května<br>20. května 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.repubblica" data-name="S úderem hodin" data-line="Svátek Italské republiky" data-more="2. června 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.repubblica.webp" width="330" height="330" alt=""><b>S úderem hodin</b><span>Svátek Italské republiky<br>2. června 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.oceans" data-name="Vlna za vlnou" data-line="Světový den oceánů" data-more="8. června 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.oceans.webp" width="330" height="330" alt=""><b>Vlna za vlnou</b><span>Světový den oceánů<br>8. června 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.duanwu" data-name="Pádla do rytmu" data-line="Svátek dračích lodí" data-more="9. června 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.duanwu.webp" width="330" height="330" alt=""><b>Pádla do rytmu</b><span>Svátek dračích lodí<br>9. června 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.yoga" data-name="Tři pozice" data-line="Mezinárodní den jógy" data-more="21. června 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.yoga.webp" width="330" height="330" alt=""><b>Tři pozice</b><span>Mezinárodní den jógy<br>21. června 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.midsummer" data-name="Krátká noc" data-line="Letní slunovrat" data-more="23.–26. 6. 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.midsummer.webp" width="330" height="330" alt=""><b>Krátká noc</b><span>Letní slunovrat<br>23.–26. 6. 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.tanabata" data-name="Zítra ve stejný čas" data-line="Tanabata (Japonsko)" data-more="1.–7. 7. 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.tanabata.webp" width="330" height="330" alt=""><b>Zítra ve stejný čas</b><span>Tanabata (Japonsko)<br>1.–7. 7. 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.july4" data-name="Obloha plná ohňostrojů" data-line="Den nezávislosti USA" data-more="4. července 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.july4.webp" width="330" height="330" alt=""><b>Obloha plná ohňostrojů</b><span>Den nezávislosti USA<br>4. července 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.fetenationale" data-name="Vydržet do finále" data-line="Státní svátek Francie" data-more="14. července 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.fetenationale.webp" width="330" height="330" alt=""><b>Vydržet do finále</b><span>Státní svátek Francie<br>14. července 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.friendship" data-name="Něco ke sdílení" data-line="Mezinárodní den přátelství" data-more="30. července 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.friendship.webp" width="330" height="330" alt=""><b>Něco ke sdílení</b><span>Mezinárodní den přátelství<br>30. července 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.qixi" data-name="Stračí most" data-line="Svátek Qixi" data-more="8. srpna 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.qixi.webp" width="330" height="330" alt=""><b>Stračí most</b><span>Svátek Qixi<br>8. srpna 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.gwangbok" data-name="Ráno a večer" data-line="Den osvobození Koreje" data-more="15. srpna 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.gwangbok.webp" width="330" height="330" alt=""><b>Ráno a večer</b><span>Den osvobození Koreje<br>15. srpna 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.midautumn" data-name="Měsíční králík" data-line="Svátek středu podzimu" data-more="15. září 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.midautumn.webp" width="330" height="330" alt=""><b>Měsíční králík</b><span>Svátek středu podzimu<br>15. září 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.guoqing" data-name="Říjnové svítání" data-line="Státní svátek Číny" data-more="1. října 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.guoqing.webp" width="330" height="330" alt=""><b>Říjnové svítání</b><span>Státní svátek Číny<br>1. října 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.einheit" data-name="Dvě poloviny, jeden celek" data-line="Den německé jednoty" data-more="3. října 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.einheit.webp" width="330" height="330" alt=""><b>Dvě poloviny, jeden celek</b><span>Den německé jednoty<br>3. října 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.chongyang" data-name="Pět schodů vzhůru" data-line="Svátek dvojité devítky" data-more="8. října 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.chongyang.webp" width="330" height="330" alt=""><b>Pět schodů vzhůru</b><span>Svátek dvojité devítky<br>8. října 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.hangul" data-name="Čtyřiadvacet písmen" data-line="Den písma hangul" data-more="9. října 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.hangul.webp" width="330" height="330" alt=""><b>Čtyřiadvacet písmen</b><span>Den písma hangul<br>9. října 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.fiestanacional" data-name="Pauza v poledne" data-line="Státní svátek Španělska" data-more="12. října 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.fiestanacional.webp" width="330" height="330" alt=""><b>Pauza v poledne</b><span>Státní svátek Španělska<br>12. října 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.halloween" data-name="Netopýr u dveří" data-line="Halloween" data-more="31. října 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.halloween.webp" width="330" height="330" alt=""><b>Netopýr u dveří</b><span>Halloween<br>31. října 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.thanksgiving" data-name="Společný čas" data-line="Den díkůvzdání (USA)" data-more="25. listopadu 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.thanksgiving.webp" width="330" height="330" alt=""><b>Společný čas</b><span>Den díkůvzdání (USA)<br>25. listopadu 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.advent" data-name="Odpočítávání dní" data-line="Advent" data-more="1.–24. 12. 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.advent.webp" width="330" height="330" alt=""><b>Odpočítávání dní</b><span>Advent<br>1.–24. 12. 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.mountain" data-name="O něco výš" data-line="Mezinárodní den hor" data-more="11. prosince 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.mountain.webp" width="330" height="330" alt=""><b>O něco výš</b><span>Mezinárodní den hor<br>11. prosince 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.dongzhi" data-name="Počítání devítek" data-line="Zimní slunovrat" data-more="22. prosince 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.dongzhi.webp" width="330" height="330" alt=""><b>Počítání devítek</b><span>Zimní slunovrat<br>22. prosince 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.joya" data-name="108 úderů" data-line="Konec roku (Japonsko)" data-more="25.–31. 12. 2027" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.joya.webp" width="330" height="330" alt=""><b>108 úderů</b><span>Konec roku (Japonsko)<br>25.–31. 12. 2027</span></a></li>
+          <li><a href="#awards/ltd.2027.newyear" data-name="Rok se rozevírá" data-line="Nový rok" data-more="31. 12. 2027 – 1. 1. 2028" data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2027.newyear.webp" width="330" height="330" alt=""><b>Rok se rozevírá</b><span>Nový rok<br>31. 12. 2027 – 1. 1. 2028</span></a></li>
+          <li><a href="#awards/ltd.2028.spring7" data-name="Každý den o jedno víc" data-line="Lunární nový rok" data-more="26. 1. – 1. 2. 2028 · Jižní Korea: 27. 1. – 2. 2." data-kind="Limitované odznaky"><img loading="lazy" src="../art/grid/ltd.2028.spring7.webp" width="330" height="330" alt=""><b>Každý den o jedno víc</b><span>Lunární nový rok<br>26. 1. – 1. 2. 2028</span></a></li>
+        </ul>
+      </section>
+      <div class="looks"><div><h3>Jeden jeřáb, dva papíry</h3><p>Kasumi je v aplikaci od začátku: barvy se shora dolů pozvolna mění jako obloha za svítání. Washi je součástí Pro: ručně vyráběný papír v sytých barvách. V aplikaci mezi nimi přepínejte, kdy chcete.</p></div>
+        <div class="looks-pair paper-choice" role="radiogroup" aria-label="Téma odznaků"><label><input type="radio" name="paper-pair" value="bokashi" aria-label="Kasumi" checked><img loading="lazy" src="../art/crane/kasumi.webp" width="1000" height="1000" alt="Jeřáb v tématu Kasumi"><span>Kasumi</span></label><label><input type="radio" name="paper-pair" value="original" aria-label="Washi"><img loading="lazy" src="../art/crane/washi.webp" width="1000" height="1000" alt="Jeřáb v tématu Washi"><span>Washi</span></label></div></div>
+    </div>
+  </section>
+
+  <!-- The pictures of the app: art/screens/, names as screens-tool/make.py writes them. Replace the files, not the page. -->
+  <section class="panel" id="features" data-is="straw" data-title="Funkce · Fold Count+">
+    <div class="panel-in wrap">
+      <div class="head"><h2>Vytvořeno pro iPhone Duo</h2></div>
+      <div class="features">
+        <div class="feature-tabs" role="tablist" aria-label="Funkce">
+          <button type="button" role="tab" value="displays" id="ftab-displays" aria-controls="feature-displays" aria-selected="true">Oba displeje</button>
+          <button type="button" role="tab" value="island" id="ftab-island" aria-controls="feature-island" aria-selected="false">Dynamic Island</button>
+          <button type="button" role="tab" value="history" id="ftab-history" aria-controls="feature-history" aria-selected="false">Historie a hodiny</button>
+          <button type="button" role="tab" value="angles" id="ftab-angles" aria-controls="feature-angles" aria-selected="false">Úhly</button>
+          <button type="button" role="tab" value="habits" id="ftab-habits" aria-controls="feature-habits" aria-selected="false">Návyky a Baterie</button>
+          <button type="button" role="tab" value="recap" id="ftab-recap" aria-controls="feature-recap" aria-selected="false">Karty shrnutí</button>
+          <button type="button" role="tab" value="themes" id="ftab-themes" aria-controls="feature-themes" aria-selected="false">Témata</button>
+          <button type="button" role="tab" value="elsewhere" id="ftab-elsewhere" aria-controls="feature-elsewhere" aria-selected="false">iPad, Mac a hodinky</button>
+        </div>
+        <div>
+          <article class="feature on" id="feature-displays" role="tabpanel" aria-labelledby="ftab-displays">
+            <div class="feature-words"><h3>Otevřený prostorný, zavřený úhledný</h3><p class="lead">Na vnitřním displeji stojí karty ve dvou sloupcích a vyhýbají se ohybu. Na vnějším se stejná čísla vejdou do jedné ruky.</p></div>
+            <div class="shots"><div class="pair"><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/dashboard-inner-cs-night.webp"><img src="../art/screens/dashboard-inner-cs-day.webp" width="1600" height="1162" style="--r:1.3769" loading="lazy" alt="Fold Count+ na vnitřním displeji iPhonu Duo: vlevo dnešní počet a historie, vpravo odznaky a úhly"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/dashboard-outer-cs-night.webp"><img src="../art/screens/dashboard-outer-cs-day.webp" width="840" height="1170" style="--r:0.7179" loading="lazy" alt="Stejný obsah na vnějším displeji"></picture></div></div>
+          </article>
+          <article class="feature" id="feature-island" role="tabpanel" aria-labelledby="ftab-island">
+            <div class="feature-words"><h3>Na očích, i když děláte něco jiného</h3><p class="lead">Dnešní počet zůstává v Dynamic Islandu: na vnitřním displeji, na vnějším i napůl složený.</p></div>
+            <div class="shots"><div class="pair"><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/island-inner-cs-night.webp"><img src="../art/screens/island-inner-cs-day.webp" width="1600" height="1162" style="--r:1.3769" loading="lazy" alt="Plocha na vnitřním displeji iPhonu Duo s widgety Fold Count+ a dnešními 28 rozloženími v Dynamic Islandu"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/island-outer-cs-night.webp"><img src="../art/screens/island-outer-cs-day.webp" width="840" height="1170" style="--r:0.7179" loading="lazy" alt="Rozbalený Dynamic Island na vnějším displeji ukazuje 28 rozložení, 28 složení a čas na vnitřním displeji"></picture></div></div>
+          </article>
+          <article class="feature" id="feature-history" role="tabpanel" aria-labelledby="ftab-history">
+            <div class="feature-words"><h3>Čtyřiadvacet hodin jako ciferník</h3><p class="lead">Hodiny ukazují, jak dlouho byl dnes telefon rozložený, složený a částečně otevřený. Podívejte se zpět: 7 dní, 30 dní, 1 rok nebo celé období.</p></div>
+            <div class="shots"><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/dashboard-upright-cs-night.webp"><img src="../art/screens/dashboard-upright-cs-day.webp" width="1120" height="1541" style="--r:0.7268" loading="lazy" alt="Vnitřní displej na výšku: 24hodinové hodiny dnešního dne, součty, odznaky a úhly"></picture></div>
+          </article>
+          <article class="feature" id="feature-angles" role="tabpanel" aria-labelledby="ftab-angles">
+            <div class="feature-words"><h3>Půlka cesty se taky počítá</h3><p class="lead">Když je Fold Count+ na obrazovce, podržte iPhone Duo 3 sekundy částečně otevřený a započítá se jako polosložení. Karta „Úhly“ ukazuje, kde se zastavujete nejčastěji.</p></div>
+            <div class="shots"><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/angles-inner-cs-night.webp"><img src="../art/screens/angles-inner-cs-day.webp" width="1600" height="1162" style="--r:1.3769" loading="lazy" alt="Karta „Úhly“: nejčastěji 95–100°, v průměru 101°"></picture></div>
+          </article>
+          <article class="feature" id="feature-habits" role="tabpanel" aria-labelledby="ftab-habits">
+            <div class="feature-words"><h3>Hodiny, kdy po něm saháte</h3><p class="lead">Čtvereček za každou hodinu týdne: čím sytější barva, tím častěji rozkládáte. S Pro karta „Baterie“ odhadne, jak rychle ubývá baterie v rozloženém a složeném stavu.</p></div>
+            <div class="shots"><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/habits-upright-cs-night.webp"><img src="../art/screens/habits-upright-cs-day.webp" width="1120" height="1541" style="--r:0.7268" loading="lazy" alt="Karty „Návyky“ a „Baterie“"></picture></div>
+          </article>
+          <article class="feature" id="feature-recap" role="tabpanel" aria-labelledby="ftab-recap">
+            <div class="feature-words"><h3>Několik dní v jednom obrázku</h3><p class="lead">Proměňte týden nebo měsíc v kartu, kterou můžete sdílet nebo si ji nechat. Karty za dřívější týdny a měsíce jsou součástí Pro.</p></div>
+            <div class="shots"><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/recap-outer-cs-night.webp"><img src="../art/screens/recap-outer-cs-day.webp" width="840" height="1170" style="--r:0.7179" loading="lazy" alt="Karta shrnutí na vnějším displeji"></picture></div>
+          </article>
+          <article class="feature" id="feature-themes" role="tabpanel" aria-labelledby="ftab-themes">
+            <div class="feature-words"><h3>Jedna tvář pro den, druhá pro noc</h3><p class="lead">Téma mění víc než barvy: mění se s ním grafy i drobnosti v rozích. „Perla“ a další témata jsou součástí Pro.</p>
+              <div class="swatches" role="group" aria-label="Vyberte téma k prohlédnutí"><button type="button" value="pearl-day" aria-pressed="true"><i style="--a:#F4EEF6;--b:#B8650F"></i>Perla ve dne</button><button type="button" value="pearl-night" aria-pressed="false"><i style="--a:#232838;--b:#F0A04B"></i>Perla v noci</button><button type="button" value="fireworks" aria-pressed="false"><i style="--a:#2A1240;--b:#F07AB8"></i>Půlnoční ohňostroj</button><button type="button" value="christmas" aria-pressed="false"><i style="--a:#DDEFE1;--b:#2E8B57"></i>Vánoce</button><button type="button" value="gilded" aria-pressed="false"><i style="--a:#F7EBD6;--b:#8E1F33"></i>Zlacený samet</button></div></div>
+            <div class="shots"><figure class="theme on" data-theme="pearl-day"><img src="../art/screens/theme-pearl-day-inner-cs.webp" width="1600" height="1162" style="--r:1.3769" loading="lazy" alt="Téma: Perla ve dne"><figcaption>Perla ve dne</figcaption></figure><figure class="theme" data-theme="pearl-night"><img src="../art/screens/theme-pearl-night-inner-cs.webp" width="1600" height="1162" style="--r:1.3769" loading="lazy" alt="Téma: Perla v noci"><figcaption>Perla v noci</figcaption></figure><figure class="theme" data-theme="fireworks"><img src="../art/screens/theme-fireworks-inner-cs.webp" width="1600" height="1162" style="--r:1.3769" loading="lazy" alt="Téma: Půlnoční ohňostroj"><figcaption>Půlnoční ohňostroj</figcaption></figure><figure class="theme" data-theme="christmas"><img src="../art/screens/theme-christmas-inner-cs.webp" width="1600" height="1162" style="--r:1.3769" loading="lazy" alt="Téma: Vánoce"><figcaption>Vánoce</figcaption></figure><figure class="theme" data-theme="gilded"><img src="../art/screens/theme-gilded-inner-cs.webp" width="1600" height="1162" style="--r:1.3769" loading="lazy" alt="Téma: Zlacený samet"><figcaption>Zlacený samet</figcaption></figure></div>
+          </article>
+          <article class="feature" id="feature-elsewhere" role="tabpanel" aria-labelledby="ftab-elsewhere">
+            <div class="feature-words"><h3>Stejná čísla všude</h3><p class="lead">S Pro se vaše počty a odznaky dostanou na iPad, Mac a Apple Watch přes váš soukromý iCloud. Samotné počítání probíhá na iPhonu Duo.</p></div>
+            <div class="shots"><div class="others"><figure><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/mac-night-cs.webp"><img src="../art/screens/mac-cs.webp" width="1600" height="1032" style="--r:1.5504" loading="lazy" alt="Fold Count+ na Macu"></picture><figcaption>Mac</figcaption></figure><figure><picture><source media="(prefers-color-scheme: dark)" srcset="../art/screens/ipad-night-cs.webp"><img src="../art/screens/ipad-cs.webp" width="1100" height="1466" style="--r:0.7503" loading="lazy" alt="Fold Count+ na iPadu"></picture><figcaption>iPad</figcaption></figure><figure class="watch"><img src="../art/screens/watch-cs.webp" width="422" height="514" style="--r:0.8210" loading="lazy" alt="Odznak na Apple Watch: Jeden oblet"><figcaption>Apple Watch</figcaption></figure></div></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="support" data-is="mint" data-title="Podpora · Fold Count+">
+    <div class="panel-in wrap">
+      <div class="head"><h2>S čím můžeme pomoci?</h2>
+        <p class="lead">Otázky, potíže nebo nápady? <a href="#feedback">Napište nám dopis</a>, nebo e-mail na <a href="mailto:fayne.tien@gmail.com">fayne.tien@gmail.com</a>. Uveďte prosím model iPhonu a verzi iOS.</p></div>
+      <div class="support">
+        <section aria-labelledby="setup"><h3 id="setup">Nastavte automatické počítání</h3>
+          <p>Fold Count+ počítá, když je otevřený. Aby se počítalo každé rozložení i složení, i když je Fold Count+ zavřený a po restartu, vytvořte jednou v aplikaci Zkratky dvě automatizace. Potřebujete iOS 27.2 nebo novější.</p>
+          <div class="card" id="quick"><h4>Rychlé nastavení</h4><ol class="steps">
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>Přidejte obě automatizace</strong> Ve Fold Count+ klepněte na kartě „Automatické počítání“ na „Návod“. V části „Rychlé nastavení“ klepněte na „Přidat automatizaci ‚Unfold‘“ a pak na „Přidat automatizaci ‚Fold‘“. U každé klepněte na „Získat zkratku“ a pak na „Přidat zkratku“.</label></li>
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>Otevřít „Automatizace“</strong> Vraťte se do návodu a klepněte na „Otevřít ‚Automatizace‘“.</label>
+                <a class="button plain" data-iphone="shortcuts://automations" hidden>Otevřít „Automatizace“</a>
+                <p class="soft">Pokud se v aplikaci Zkratky místo toho zobrazují „Všechny zkratky“, klepněte na ‹ a potom na „Automatizace“. Na rozloženém iPhonu najdete „Automatizace“ na bočním panelu.</p>
+                <p class="path" aria-hidden="true"><span class="back"><svg viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></svg></span><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span class="row"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg>Automatizace<svg viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></svg></span></p></li>
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>Zapněte obě</strong> Pak otevřete Zkratky a v obou zkratkách, „Unfold“ i „Fold“, zapněte „Automatizace“. Po přidání je vypnutá.</label></li>
+            </ol>
+            <p class="soft after">Jednou telefon složte a rozložte a pak otevřete Fold Count+. U položky „Automatické počítání“ by mělo být uvedeno, že naposledy proběhlo právě teď.</p></div>
+          <details class="card by-hand" id="hand"><summary><h4>Nebo je nastavte sami</h4><span class="soft">Postup pro iOS 27</span></summary><ol class="steps">
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>Otevřít Zkratky.</strong> Otevřete aplikaci Zkratky a klepnutím na + vytvořte novou zkratku.</label></li>
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>Vytvořte ji ručně.</strong> Pokud uvidíte „Popište zkratku“, klepněte vedle na ✕. Pokud se editor neotevře, klepněte na „Upravit“.</label></li>
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>Přidejte spouštěč „Otevřený nebo zavřený“.</strong> Na panelu akcí klepněte na „Automatizace“, přejděte k sekci „Displej“, klepněte na „Otevřený nebo zavřený“ a pak na „Přidat“.</label></li>
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>Vyberte „Otevřený“.</strong> Zkratka by teď měla začínat textem „Když je iPhone otevřený“. Pokud je tam něco jiného, klepněte na dané slovo a vyberte „Otevřený“. „Oznámit“ nechte vypnuté.</label></li>
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>Přidejte akci aplikace Fold Count+.</strong> Na panelu akcí přejděte v seznamu aplikací na Fold Count+, klepněte na ni a pak na „Zaznamenat složení nebo rozložení“. Zkratka teď zobrazuje „Zaznamenat Rozložení“.</label></li>
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>Pojmenujte ji „Rozložení“.</strong> Klepněte nahoře na název zkratky, vyberte „Přejmenovat“, zadejte „Rozložení“ a klepněte na „Hotovo“. Pak se vraťte zpět.</label></li>
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>Opakujte pro „Zavřený“.</strong> Vytvořte druhou zkratku podle kroků 1 až 6, ale v kroku 4 vyberte „Zavřený“, klepnutím na „Rozložení“ ho změňte na „Složení“ a zkratku pojmenujte „Složení“.</label></li>
+              <li><label><input type="checkbox"><i aria-hidden="true"></i><strong>Ověřte, že vše funguje.</strong> Složte a rozložte iPhone a pak otevřete Fold Count+. U položky „Automatické počítání“ by mělo být uvedeno, že naposledy proběhlo právě teď.</label></li>
+            </ol></details>
+          <p class="soft under-card">Názvy v aplikaci Zkratky na vašem iPhonu se mohou trochu lišit.</p>
+        </section>
+        <div class="stack">
+          <section aria-labelledby="faq"><h3 id="faq">Časté otázky</h3>
+            <div class="find" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><input type="search" autocomplete="off" aria-label="Prohledat odpovědi" placeholder="Hledejte, například „iCloud“"></div>
+            <p class="found soft" role="status"></p>
+            <div class="answers">
+              <details><summary>Proč se mé počty vynulovaly?</summary><p>Bez Fold Count+ Pro existují počty jen po dobu, kdy aplikace běží. Smažou se, když se Fold Count+ zavře, i když ho iOS zavře na pozadí, a také po restartu iPhonu. Fold Count+ Pro ukládá každý počet.</p></details>
+              <details><summary>Jak obnovím Fold Count+ Pro?</summary><p>Otevřete Fold Count+, klepněte na <em>Odemknout Pro</em> a pak na <em>Obnovit nákupy</em> s účtem Apple, kterým jste předplatné nebo nákup pořídili. Oba tarify, měsíční i „Navždy“, podporují Rodinné sdílení: členové vaší rodinné skupiny získají Pro také.</p></details>
+              <details><summary>Jak zruším měsíční předplatné?</summary><p>Ve Fold Count+ otevřete <em>Nastavení</em> a klepněte na <em>Spravovat předplatné</em>. Můžete také otevřít aplikaci Nastavení, klepnout na své jméno a pak na <em>Předplacené služby</em>. Pro zůstane odemčený do konce zaplaceného měsíce. Uložené počty zůstanou na iCloudu a vrátí se, když si znovu předplatíte nebo koupíte tarif „Navždy“.</p></details>
+              <details><summary>Můžu přejít z měsíčního tarifu na „Navždy“?</summary><p>Ano. Ve Fold Count+ otevřete <em>Nastavení</em> a klepněte na <em>Přejít na tarif „Navždy“</em>. Pak zrušte měsíční předplatné přes <em>Spravovat předplatné</em>, abyste neplatili znovu.</p></details>
+              <details><summary>Mé počty se nesynchronizují</summary><p>Synchronizace vyžaduje Fold Count+ Pro, účet iCloud a zapnutý iCloud pro Fold Count+ v aplikaci Nastavení. Když Fold Count+ nemůže iCloud používat, zobrazí „iCloud je vypnutý“. Synchronizace může trvat několik minut, zvlášť po přeinstalaci.</p></details>
+              <details><summary>„Automatické počítání“ hlásí, že ještě neproběhlo</summary><p>Otevřete <a data-iphone="shortcuts://automations">„Automatizace“ v aplikaci Zkratky</a> a zkontrolujte, že jsou obě automatizace zapnuté. Pokud místo toho vidíte „Všechny zkratky“: na složeném telefonu klepněte na ‹ a potom na <em>Automatizace</em>; na rozloženém je <em>Automatizace</em> na bočním panelu. Po smazání a opětovném nainstalování Fold Count+ bude možná potřeba do automatizací znovu přidat akci Fold Count+.</p></details>
+              <details><summary>Na widgetech je zámek</summary><p>Widgety ukazují uložené počty, takže potřebují Fold Count+ Pro.</p></details>
+              <details><summary>Co se počítá jako rozložení?</summary><p>Každé otevření iPhonu ze zavřené polohy. V <em>Nastavení › Počítat</em> můžete počítat jen rozložení, nebo rozložení i složení dohromady.</p></details>
+              <details><summary>Co počítá denní cíl?</summary><p>To, co jste zvolili v <em>Nastavení › Počítat</em>: jen rozložení, nebo rozložení i složení dohromady.</p></details>
+              <details><summary>Co jsou odznaky a potřebuji pro ně Pro?</summary><p>Odznaky jsou papírové medailonky, které získáváte používáním iPhonu Duo. Jsou zdarma a zůstávají ve vašem iPhonu. Otevřete některý v aplikaci: dvěma prsty ho zvětšíte, jedním otočíte. Fold Count+ Pro je navíc uchovává na iCloudu, vrací po přeinstalaci, zobrazuje na iPadu, Macu a Apple Watch a započítá to, co už je zaznamenané.</p></details>
+              <details><summary>Proč „Baterie“ zatím neukazuje číslo?</summary><p>„Baterie“ je součástí Fold Count+ Pro a potřebuje asi týden používání. iOS udává stav baterie po 5% krocích a číslo je odhad.</p></details>
+              <details><summary>Smaže vynulování mé odznaky?</summary><p>Ne. <em>Vynulovat všechny statistiky</em> smaže počty; už získané odznaky zůstanou.</p></details>
+              <details><summary>Jak smažu svá data?</summary><p>Ve Fold Count+ otevřete <em>Nastavení</em> a klepněte na <em>Vynulovat všechny statistiky</em>. S Fold Count+ Pro se tím data smažou i z iCloudu a vaše další zařízení je smažou při příští synchronizaci. Mohou se smazat i počty, které jiné zařízení zaznamenalo offline, než k němu vynulování dorazilo. Už získané odznaky, denní cíl a měsíční výzva zůstanou. Viz <a href="privacy.html">„Zásady ochrany osobních údajů“</a>.</p></details>
+            </div>
+            <p class="none card" hidden>Toto slovo žádná odpověď neobsahuje. <a href="#feedback">Zeptejte se nás dopisem</a>.</p>
+          </section>
+          <section aria-labelledby="needs"><h3 id="needs">Požadavky</h3>
+            <p>Počítání vyžaduje iPhone Duo se systémem iOS 27.1 nebo novějším. S Fold Count+ Pro ukazují ostatní iPhony počty a odznaky synchronizované přes iCloud z vašeho iPhonu Duo.</p></section>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="feedback" data-is="dusk" data-title="Zpětná vazba · Fold Count+">
+    <div class="panel-in wrap desk">
+      <div class="head"><h2>Napište nám dopis</h2><p class="lead">Potíž, na kterou jste narazili, nápad, odznak, který byste rádi viděli: tady je pro to místo.</p></div>
+      <div class="letter-wrap">
+        <form class="letter" id="letter" action="mailto:fayne.tien@gmail.com" method="post" enctype="text/plain">
+          <fieldset aria-describedby="wrong-kind"><legend>Čeho se to týká</legend>
+            <div class="kinds">
+              <label><input type="radio" name="kind" value="problem"><span><img loading="lazy" src="../art/grid/ltd.2027.halloween.webp" width="330" height="330" alt="">Potíž</span></label>
+              <label><input type="radio" name="kind" value="idea"><span><img loading="lazy" src="../art/grid/hours.1.webp" width="330" height="330" alt="">Nápad</span></label>
+              <label><input type="radio" name="kind" value="praise"><span><img loading="lazy" src="../art/grid/unfolds.100.webp" width="330" height="330" alt="">Něco milého</span></label>
+              <label><input type="radio" name="kind" value="award"><span><img loading="lazy" src="../art/grid/ltd.2027.hanami.webp" width="330" height="330" alt="">Přání odznaku</span></label>
+            </div><p class="wrong" id="wrong-kind" role="alert"></p></fieldset>
+          <div><label class="name" for="f-message">Vaše zpráva</label><textarea id="f-message" name="message" rows="7" required aria-describedby="wrong-message" placeholder="Pokud se něco pokazilo: co jste udělali a co jste viděli?"></textarea>
+            <div class="under"><p class="wrong" id="wrong-message" role="alert"></p><span class="count"></span></div></div>
+          <div><label class="name" for="f-email">E-mail pro odpověď <small>jen pokud chcete</small></label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" aria-describedby="wrong-email" placeholder="name@example.com"><p class="wrong" id="wrong-email" role="alert"></p></div>
+          <fieldset><legend>Pokud je znáte</legend><div class="three">
+              <div><label class="name" for="f-app">Verze aplikace</label><select id="f-app" name="app"><option value="">Neuvádět</option><option value="2.0">2.0</option><option value="1.3.1">1.3.1</option><option value="1.3">1.3</option><option value="older">Starší</option></select></div>
+              <div><label class="name" for="f-device">Zařízení</label><select id="f-device" name="device"><option value="">Neuvádět</option><option value="iPhone Duo">iPhone Duo</option><option value="other iPhone">Jiný iPhone</option><option value="iPad">iPad</option><option value="Mac">Mac</option><option value="Apple Watch">Apple Watch</option></select></div>
+              <div><label class="name" for="f-ios">Verze iOS</label><select id="f-ios" name="ios"><option value="">Neuvádět</option><option value="27.3">iOS 27.3</option><option value="27.2">iOS 27.2</option><option value="27.1">iOS 27.1</option><option value="newer">Novější</option><option value="older">Starší</option></select></div>
+            </div></fieldset>
+          <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <div class="links"><button class="button" type="submit">Otevřít v poštovní aplikaci</button><button class="button plain copy" type="button">Zkopírovat text</button></div>
+          <p class="what">Váš dopis půjde na fayne.tien@gmail.com.</p>
+        </form>
+        <div class="letter thanks" id="thanks" hidden>
+          <div class="turn" role="img" aria-label="Papírový odznak: Něco ke sdílení"></div>
+          <h3 tabindex="-1" data-if="mail">Dopis je hotový, zbývá jeden krok</h3><h3 tabindex="-1" data-if="posted">Dorazil. Děkujeme</h3><h3 tabindex="-1" data-if="failed">Nepodařilo se to odeslat</h3>
+          <p data-if="mail">Vaše poštovní aplikace by teď měla být otevřená. Odešlete dopis odtamtud a je na cestě. Děkujeme, že jste si našli čas.</p>
+          <p data-if="posted">Přečteme si ho. Pokud jste nechali adresu, odpověď přijde tam.</p>
+          <p data-if="failed">Možná vypadlo připojení. Váš text tu stále je: pošlete ho raději e-mailem, nebo si ho zkopírujte.</p>
+          <div class="links"><button class="button reopen" type="button" data-if="mail failed">Otevřít poštu</button><button class="button plain copy" type="button" data-if="mail failed">Zkopírovat text</button><button class="button plain back" type="button" data-if="mail failed">Zpět k dopisu</button><button class="button plain another" type="button" data-if="posted mail">Napsat další</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<dialog class="stage" aria-labelledby="stage-name">
+  <div class="room" aria-hidden="true"><div class="panes"><i></i></div><div class="twig far"><i></i></div><div class="twig near"><i></i></div></div>
+  <div class="stage-in">
+    <div class="stage-bar"><button class="round close" type="button" aria-label="Zavřít"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div><a class="round" data-languages href="#languages" aria-label="Jazyk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c4.6 4.6 4.6 12.4 0 17M12 3.5c-4.6 4.6-4.6 12.4 0 17"/></svg></a><button class="round before" type="button" aria-label="Předchozí odznak"><svg viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></svg></button><button class="round after" type="button" aria-label="Další odznak"><svg viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></svg></button></div></div>
+    <div class="turn" role="img"></div>
+    <div class="stage-words"><p class="kind"></p><h2 id="stage-name" tabindex="-1"></h2><p class="line"></p><p class="more"></p>
+      <div class="links"><button class="button again" type="button">Poskládat znovu</button><button class="button plain flip" type="button">Otočit</button></div>
+      <div class="paper-choice paper-switch" role="radiogroup" aria-label="Téma odznaků"><label><input type="radio" name="paper-stage" value="bokashi" checked><img data-own loading="lazy" src="../art/grid/unfolds.1000.webp" width="330" height="330" alt=""><span>Kasumi</span></label><label><input type="radio" name="paper-stage" value="original"><img data-own loading="lazy" src="../art/washi/grid/unfolds.1000.webp" width="330" height="330" alt=""><span>Washi</span></label></div></div>
+  </div>
+</dialog>
+<dialog class="languages" id="languages" aria-labelledby="languages-title">
+  <div class="languages-sheet">
+    <div class="languages-head"><h2 id="languages-title" tabindex="-1">Jazyk</h2><a class="round" data-close href="#main" aria-label="Zavřít"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></a></div>
+    <section class="languages-region languages-own" hidden><h3>Návrhy</h3><ul></ul></section>
+    <div class="languages-all"><div class="asia">
+      <section class="languages-region"><h3>Asie a Tichomoří</h3><ul><li><a href="../zh-Hans/" lang="zh-Hans" hreflang="zh-Hans"><span>简体中文</span></a></li><li><a href="../zh-Hant/" lang="zh-Hant" hreflang="zh-Hant"><span>繁體中文</span></a></li><li><a href="../ja/" lang="ja" hreflang="ja"><span>日本語</span></a></li><li><a href="../ko/" lang="ko" hreflang="ko"><span>한국어</span></a></li><li><a href="../hi/" lang="hi" hreflang="hi"><span>हिन्दी</span></a></li><li><a href="../id/" lang="id" hreflang="id"><span>Bahasa Indonesia</span></a></li><li><a href="../ms/" lang="ms" hreflang="ms"><span>Bahasa Melayu</span></a></li><li><a href="../fil/" lang="fil" hreflang="fil"><span>Filipino</span></a></li><li><a href="../vi/" lang="vi" hreflang="vi"><span>Tiếng Việt</span></a></li><li><a href="../th/" lang="th" hreflang="th"><span>ไทย</span></a></li></ul></section>
+    </div><div class="between">
+      <section class="languages-region"><h3>Blízký východ a Afrika</h3><ul><li><a href="../ar/" lang="ar" hreflang="ar"><span dir="rtl">العربية</span></a></li><li><a href="../he/" lang="he" hreflang="he"><span dir="rtl">עברית</span></a></li></ul></section>
+      <section class="languages-region"><h3>Amerika</h3><ul><li><a href="../" lang="en" hreflang="en"><span>English</span></a></li><li><a href="../es/" lang="es" hreflang="es"><span>Español</span></a></li><li><a href="../fr/" lang="fr" hreflang="fr"><span>Français</span></a></li><li><a href="../pt-BR/" lang="pt-BR" hreflang="pt-BR"><span>Português (Brasil)</span></a></li></ul></section>
+    </div><div class="europe">
+      <section class="languages-region"><h3>Evropa</h3><ul><li><a href="../ca/" lang="ca" hreflang="ca"><span>Català</span></a></li><li><a href="../cs/" lang="cs" hreflang="cs" aria-current=true><span>Čeština</span></a></li><li><a href="../da/" lang="da" hreflang="da"><span>Dansk</span></a></li><li><a href="../de/" lang="de" hreflang="de"><span>Deutsch</span></a></li><li><a href="../et/" lang="et" hreflang="et"><span>Eesti</span></a></li><li><a href="../" lang="en" hreflang="en"><span>English</span></a></li><li><a href="../es/" lang="es" hreflang="es"><span>Español</span></a></li><li><a href="../fr/" lang="fr" hreflang="fr"><span>Français</span></a></li><li><a href="../hr/" lang="hr" hreflang="hr"><span>Hrvatski</span></a></li><li><a href="../is/" lang="is" hreflang="is"><span>Íslenska</span></a></li><li><a href="../it/" lang="it" hreflang="it"><span>Italiano</span></a></li><li><a href="../lv/" lang="lv" hreflang="lv"><span>Latviešu</span></a></li><li><a href="../lt/" lang="lt" hreflang="lt"><span>Lietuvių</span></a></li><li><a href="../hu/" lang="hu" hreflang="hu"><span>Magyar</span></a></li><li><a href="../nl/" lang="nl" hreflang="nl"><span>Nederlands</span></a></li><li><a href="../nb/" lang="nb" hreflang="nb"><span>Norsk bokmål</span></a></li><li><a href="../pl/" lang="pl" hreflang="pl"><span>Polski</span></a></li><li><a href="../pt-PT/" lang="pt-PT" hreflang="pt-PT"><span>Português (Portugal)</span></a></li><li><a href="../ro/" lang="ro" hreflang="ro"><span>Română</span></a></li><li><a href="../sk/" lang="sk" hreflang="sk"><span>Slovenčina</span></a></li><li><a href="../sl/" lang="sl" hreflang="sl"><span>Slovenščina</span></a></li><li><a href="../fi/" lang="fi" hreflang="fi"><span>Suomi</span></a></li><li><a href="../sv/" lang="sv" hreflang="sv"><span>Svenska</span></a></li><li><a href="../tr/" lang="tr" hreflang="tr"><span>Türkçe</span></a></li><li><a href="../el/" lang="el" hreflang="el"><span>Ελληνικά</span></a></li><li><a href="../bg/" lang="bg" hreflang="bg"><span>Български</span></a></li><li><a href="../ru/" lang="ru" hreflang="ru"><span>Русский</span></a></li><li><a href="../uk/" lang="uk" hreflang="uk"><span>Українська</span></a></li></ul></section>
+    </div></div>
+  </div>
+</dialog>
+<div class="opened" role="status" hidden><span><span class="hinge" aria-hidden="true"><i></i><i></i><b></b></span></span><p></p></div>
+<footer class="foot"><div class="wrap">
+  <ul><li><a href="#support">Podpora</a></li><li><a href="#feedback">Zpětná vazba</a></li><li><a href="privacy.html">Zásady ochrany osobních údajů</a></li><li><a class="tongue" data-languages href="#languages" aria-label="Jazyk: Čeština"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c4.6 4.6 4.6 12.4 0 17M12 3.5c-4.6 4.6-4.6 12.4 0 17"/></svg><span>Čeština</span></a></li></ul>
+  <p>Apple, iPhone, iPad, Mac, Apple Watch, Dynamic Island a iCloud jsou ochranné známky společnosti Apple Inc. registrované v USA a dalších zemích a oblastech. App Store je značka služby společnosti Apple Inc.</p>
+  <p>© 2026 Fan Tian</p>
+</div></footer>
+<script>/* the tab of the address, before the page is painted */
+  (() => { const p = [...document.querySelectorAll('.panel')], on = p.find(x => x.id === location.hash.slice(1).split('/')[0]) ?? p[0]; on.classList.add('on'); document.documentElement.dataset.wall = on.dataset.is; document.documentElement.dataset.tab = on.id; })()</script>
+<script type="application/json" id="words">{"play":"Přehrát","again":"Přehrát znovu","reached":"{count}, {award}","found":{"few":"{n} odpovědi","one":"{n} odpověď","other":"{n} odpovědí"},"what_mail":"Tlačítko otevře vaši poštovní aplikaci s již napsaným dopisem na adresu fayne.tien@gmail.com. Obsahuje jen to, co jste vyplnili výše, a nic dalšího, a odejde až tehdy, když ho odtamtud odešlete. Samotná stránka nic neodesílá. Nemá soubory cookie ani analytiku.","what_post":"Když klepnete na „Odeslat“, to, co jste vyplnili výše, a jazyk této stránky půjde do {service} a odtud na fayne.tien@gmail.com. Nic jiného. Tato stránka nemá soubory cookie ani analytiku.","send":"Odeslat","sending":"Odesílání…","no_kind":"Vyberte jednu možnost, ať víme, jak to číst.","no_message":"Zatím je to prázdné. Stačí pár slov.","too_long":{"few":"O {n} znaky víc. Trochu to zkraťte.","one":"O {n} znak víc. Trochu to zkraťte.","other":"O {n} znaků víc. Trochu to zkraťte."},"no_email":"Adresa vypadá neúplně. Měla by vypadat jako name@example.com.","kind":"Druh","version":"Verze Fold Count+","system":"Verze systému","answer_to":"Odpovědět na","copied":"Zkopírováno. Vložte do e-mailu","not_copied":"Zkopírovat se nepodařilo","unfolded":{"few":"Rozloženo. To už je {n}×.","one":"Rozloženo. To je {n}×.","other":"Rozloženo. To už je {n}×."},"folded":{"few":"Složeno. To už je {n}×.","one":"Složeno. To je {n}×.","other":"Složeno. To už je {n}×."},"pause":"Pozastavit"}</script>
+<script type="module" src="../js/main.js?v=6c16" onerror="document.documentElement.plain()"></script>
+</body>
+</html>
